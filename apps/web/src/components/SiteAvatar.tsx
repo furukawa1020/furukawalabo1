@@ -263,25 +263,49 @@ export const SiteAvatar = () => {
     const [visitorCount, setVisitorCount] = useState<number | null>(null);
     const [showBubble, setShowBubble] = useState(false);
     const [bubbleVisible, setBubbleVisible] = useState(false);
+    const fetchedRef = useRef(false);
 
     useEffect(() => {
-        fetch('https://api.counterapi.dev/v1/furukawalab-site/visits/up')
-            .then(res => res.json())
+        if (fetchedRef.current) return;
+        fetchedRef.current = true;
+
+        const showCount = (count: number) => {
+            setVisitorCount(count);
+            setTimeout(() => {
+                setShowBubble(true);
+                setTimeout(() => setBubbleVisible(true), 50);
+            }, 2200);
+            setTimeout(() => {
+                setBubbleVisible(false);
+                setTimeout(() => setShowBubble(false), 500);
+            }, 14500);
+        };
+
+        // Primary: self-hosted Netlify Edge Function (/_visits with Netlify Blobs)
+        // Fallback: localStorage counter (for local dev / offline)
+        fetch('/_visits')
+            .then(res => {
+                if (!res.ok) throw new Error('visits endpoint failed');
+                return res.json();
+            })
             .then(data => {
-                const count = data.count ?? data.value ?? null;
-                if (count !== null) {
-                    setVisitorCount(count);
-                    setTimeout(() => {
-                        setShowBubble(true);
-                        setTimeout(() => setBubbleVisible(true), 50);
-                    }, 2500);
-                    setTimeout(() => {
-                        setBubbleVisible(false);
-                        setTimeout(() => setShowBubble(false), 500);
-                    }, 12500);
+                const count = typeof data?.count === 'number' ? data.count : null;
+                if (count !== null && count > 0) {
+                    showCount(count);
+                } else {
+                    throw new Error('invalid count');
                 }
             })
-            .catch(() => { /* silently fail */ });
+            .catch(() => {
+                try {
+                    const key = 'furukawalab_local_visits';
+                    const next = Number(localStorage.getItem(key) || '0') + 1;
+                    localStorage.setItem(key, String(next));
+                    showCount(next);
+                } catch {
+                    /* ignore storage errors */
+                }
+            });
     }, []);
 
     // キリ番判定＋はくちゃんコメント生成

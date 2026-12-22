@@ -6,6 +6,11 @@
 [dev]
   framework = "#static"
 
+# Edge Function: Self-hosted persistent visitor counter (Netlify Blobs)
+[[edge_functions]]
+  function = "visits"
+  path = "/_visits"
+
 # Edge Function: SEO prerender for all search crawlers (Googlebot, Bingbot etc.)
 # クローラーには全実績テキストを含む静的HTMLを返す
 [[edge_functions]]

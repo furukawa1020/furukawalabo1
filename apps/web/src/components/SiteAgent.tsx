@@ -83,54 +83,58 @@ export const SiteAgent = () => {
         return () => window.removeEventListener('open-site-agent', handleOpenEvent);
     }, []);
 
-    const handleSubmit = async (e: React.FormEvent) => {
-        e.preventDefault();
-        if (!input.trim() || isLoading) return;
+    const QUICK_PROMPTS = [
+        '2026年のすごい実績を全部教えて！',
+        '英語論文3本について詳しく教えて！',
+        '研究テーマ（HCI・STS・セキュリティ）を教えて！',
+        '受託開発や仕事の相談はどうすればいい？',
+    ];
 
-        const userMsg = input.trim();
+    const sendMessage = async (text: string) => {
+        const userMsg = text.trim();
+        if (!userMsg || isLoading) return;
+
         setInput('');
+        const currentMessages = messages;
         setMessages(prev => [...prev, { role: 'user', content: userMsg }]);
         setIsLoading(true);
 
         try {
             const formattedHistory: string[][] = [];
-            for (let i = 1; i < messages.length; i += 2) {
-                if (messages[i] && messages[i].role === 'user' && messages[i + 1] && messages[i + 1].role === 'bot') {
-                    formattedHistory.push([messages[i].content, messages[i + 1].content]);
+            for (let i = 1; i < currentMessages.length; i += 2) {
+                if (currentMessages[i] && currentMessages[i].role === 'user' && currentMessages[i + 1] && currentMessages[i + 1].role === 'bot') {
+                    formattedHistory.push([currentMessages[i].content, currentMessages[i + 1].content]);
                 }
             }
 
             const response = await axios.post(`${getAiBaseUrl()}/chat`, {
                 message: userMsg,
                 history: formattedHistory
-            });
+            }, { timeout: 30000 });
 
             setMessages(prev => [...prev, { role: 'bot', content: response.data.reply }]);
         } catch (error: any) {
             console.error('AI Chat Error:', error);
-            let errorMsg = 'エラーが発生しました。';
+            let errorMsg = 'ごめんね！いまAIサーバーとちょっと通信できなかったよ〜🐶💦 もう一回試してみてね！';
             if (error.response) {
                 errorMsg += ` (Status: ${error.response.status})`;
-                if (error.response.status === 503) {
-                    errorMsg += '\nAIモデルの準備ができていません。\nHuggingFace Tokenを確認してください。';
-                }
-            } else if (error.request) {
-                errorMsg += '\nサーバーからの応答がありません。CORS設定やURLを確認してください。';
-            } else {
-                errorMsg += `\n${error.message}`;
             }
-
             setMessages(prev => [...prev, { role: 'bot', content: errorMsg }]);
         } finally {
             setIsLoading(false);
         }
     };
 
+    const handleSubmit = async (e: React.FormEvent) => {
+        e.preventDefault();
+        await sendMessage(input);
+    };
+
     return (
         <div className="fixed bottom-6 z-50 flex flex-col pointer-events-none left-0 right-0 items-center md:left-auto md:right-6 md:items-end">
             {/* Chat Window */}
             {isOpen && (
-                <div className="mb-4 w-[350px] max-w-[calc(100vw-48px)] h-[500px] max-h-[70vh] bg-neutral-900 border border-neutral-700/50 rounded-2xl shadow-2xl flex flex-col overflow-hidden pointer-events-auto animate-in slide-in-from-bottom-10 fade-in duration-200">
+                <div className="mb-4 w-[390px] max-w-[calc(100vw-32px)] h-[560px] max-h-[78vh] bg-neutral-900 border border-neutral-700/50 rounded-2xl shadow-2xl flex flex-col overflow-hidden pointer-events-auto animate-in slide-in-from-bottom-10 fade-in duration-200">
                     <div className="p-4 border-b border-neutral-700/50 bg-neutral-800/50 backdrop-blur-md flex items-center justify-between">
                         <div className="flex items-center gap-2">
                             <div className={`p-1.5 rounded-lg ${status === 'online' ? 'bg-cyan-500/20' : 'bg-red-500/20'}`}>
@@ -193,6 +197,21 @@ export const SiteAgent = () => {
                                 </div>
                             </div>
                         )}
+                    </div>
+
+                    {/* Quick Prompt Chips */}
+                    <div className="px-3 py-2 border-t border-neutral-800 bg-neutral-900/80 flex gap-1.5 overflow-x-auto scrollbar-none">
+                        {QUICK_PROMPTS.map((q, idx) => (
+                            <button
+                                key={idx}
+                                type="button"
+                                disabled={isLoading}
+                                onClick={() => sendMessage(q)}
+                                className="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-neutral-800 hover:bg-cyan-900/50 text-cyan-300 border border-neutral-700 hover:border-cyan-600 transition-colors disabled:opacity-50"
+                            >
+                                {q}
+                            </button>
+                        ))}
                     </div>
 
                     <div className="p-2 border-t border-neutral-700/50 bg-neutral-800/30 flex justify-center">

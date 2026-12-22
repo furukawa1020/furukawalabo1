@@ -201,6 +201,7 @@ export default async function handler(req: Request, context: Context) {
 
   // Static pages (English publications, per-paper Google Scholar pages) & static files pass straight through
   if (
+    p.startsWith("/_visits") ||
     p.startsWith("/papers/") ||
     p.startsWith("/publications") ||
     p.startsWith("/api/") ||
