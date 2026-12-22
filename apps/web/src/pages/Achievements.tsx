@@ -3,7 +3,7 @@ import axios from 'axios';
 import { SEO } from '../components/SEO';
 import {
     Award, Briefcase, Users, FileText, Star, Mic, ExternalLink, BookOpen,
-    Images, X, ChevronLeft, ChevronRight,
+    X, ChevronLeft, ChevronRight,
 } from 'lucide-react';
 import { ResearchModal } from '../components/ResearchModal';
 import { Interaction2026Modal } from '../components/Interaction2026Modal';
@@ -58,17 +58,17 @@ const AWARD_GALLERY: GalleryItem[] = [
     { src: imgHeroesRustker, caption: 'ヒーローズ・リーグ2026 特別賞（表彰盾）', sub: 'Rustker（ラスッカー） / 2026.12' },
     { src: imgMobiCert, caption: 'EAI MobiQuitous 2026 Best Paper Award Runner-Up', sub: '準最優秀論文賞 表彰状 / 2026.11' },
     { src: imgMobiStage, caption: 'EAI MobiQuitous 2026 授賞式', sub: '大分県別府市 / 2026.11.17' },
-    { src: imgAwardOpenAICodex, caption: 'OpenAI Codex Student Builder Fest 2026 優勝', sub: 'チーム Poietra / DevDay [2026] SF 招待' },
-    { src: imgAwardElectricSheep, caption: 'Electric Sheep 2026 THE NEXT MOVE賞', sub: 'Presented by 株式会社アイシン / 2026.09' },
-    { src: imgAwardM5Flick, caption: 'M5Stack Global Innovation Contest 2026 受賞', sub: 'Game Innovation Award / M5Flick' },
-    { src: imgM5FlickDemo, caption: 'M5Flick 展示デモ', sub: '巨大クッション×グローブで日本語フリック入力' },
-    { src: imgAwardGold, caption: '学生アイデアファクトリー2025 Springer Nature Gold賞', sub: 'ポスター賞 / 2025' },
-    { src: imgSifPitch, caption: '学生アイデアファクトリー2025 プレゼン発表', sub: '2025' },
-    { src: imgAwardGeekcamp, caption: '技育CAMPハッカソン 受賞', sub: 'サポーターズ賞' },
-    { src: imgAward1, caption: '受賞・表彰アーカイブ 1' },
-    { src: imgAward2, caption: '受賞・表彰アーカイブ 2' },
-    { src: imgAward3, caption: '受賞・表彰アーカイブ 3' },
-    { src: imgAward4, caption: '受賞・表彰アーカイブ 4' },
+    { src: imgAwardOpenAICodex, caption: 'OpenAI Codex Student Builder Fest 2026 優勝', sub: 'チーム Poietra' },
+    { src: imgAwardElectricSheep, caption: 'Electric Sheep 2026 THE NEXT MOVE賞', sub: '株式会社アイシン / 2026.09' },
+    { src: imgAwardM5Flick, caption: 'M5Stack Global Innovation Contest 2026', sub: 'Game Innovation Award / M5Flick' },
+    { src: imgM5FlickDemo, caption: 'M5Flick 展示デモ' },
+    { src: imgAwardGold, caption: '学生アイデアファクトリー2025 Springer Nature Gold賞' },
+    { src: imgSifPitch, caption: '学生アイデアファクトリー2025 発表' },
+    { src: imgAwardGeekcamp, caption: '技育CAMPハッカソン サポーターズ賞' },
+    { src: imgAward1, caption: '' },
+    { src: imgAward2, caption: '' },
+    { src: imgAward3, caption: '' },
+    { src: imgAward4, caption: '' },
 ];
 
 type AchievementLink = {
@@ -111,7 +111,6 @@ type AchievementsData = {
 
 const AwardGallery = () => {
     const [activeIndex, setActiveIndex] = useState<number | null>(null);
-    const [showAllDesktop, setShowAllDesktop] = useState(true);
     const touchStartX = useRef<number | null>(null);
 
     const open = (idx: number) => setActiveIndex(idx);
@@ -149,65 +148,44 @@ const AwardGallery = () => {
 
     return (
         <div className="max-w-4xl mx-auto mb-16">
-            <div className="flex items-center justify-between gap-4 mb-5">
-                <div className="flex items-center gap-3">
-                    <div className="p-2.5 bg-neutral-100 dark:bg-neutral-800 rounded-xl border border-neutral-200 dark:border-neutral-700">
-                        <Images className="text-cyan-500" size={20} />
-                    </div>
-                    <div>
-                        <h2 className="text-2xl font-bold leading-tight">賞状・受賞ギャラリー</h2>
-                        <p className="text-xs text-neutral-500 mt-0.5">
-                            <span className="md:hidden">横にスワイプ・タップで拡大</span>
-                            <span className="hidden md:inline">クリックで拡大表示（全{AWARD_GALLERY.length}枚）</span>
-                        </p>
-                    </div>
-                </div>
-                <button
-                    type="button"
-                    onClick={() => setShowAllDesktop(v => !v)}
-                    className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-medium rounded-full border border-neutral-300 dark:border-neutral-700 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
-                >
-                    {showAllDesktop ? '折りたたむ' : `すべて表示 (${AWARD_GALLERY.length})`}
-                </button>
+            <div className="flex items-baseline justify-between gap-4 mb-4">
+                <h2 className="text-xl font-bold tracking-tight">Gallery</h2>
+                <span className="text-xs text-neutral-500">
+                    <span className="md:hidden">スワイプで閲覧 / タップで拡大 · </span>
+                    {AWARD_GALLERY.length}枚
+                </span>
             </div>
 
-            {/* Mobile: horizontal swipe carousel / Desktop: grid */}
-            <div className="flex overflow-x-auto snap-x snap-mandatory gap-3 pb-3 -mx-6 px-6 md:mx-0 md:px-0 md:pb-0 md:overflow-visible md:grid md:grid-cols-3 lg:grid-cols-4 md:gap-4 scrollbar-thin">
+            {/* Mobile: horizontal swipe / Desktop: clean 4-column photo wall */}
+            <div className="flex overflow-x-auto snap-x snap-mandatory gap-2.5 pb-2 -mx-6 px-6 md:mx-0 md:px-0 md:pb-0 md:overflow-visible md:grid md:grid-cols-4 md:gap-2.5">
                 {AWARD_GALLERY.map((item, idx) => (
                     <button
                         key={idx}
                         type="button"
                         onClick={() => open(idx)}
-                        className={`group shrink-0 w-[72vw] sm:w-[46vw] md:w-auto snap-center text-left rounded-2xl overflow-hidden bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-cyan-400 dark:hover:border-cyan-600 shadow-sm hover:shadow-lg transition-all ${
-                            !showAllDesktop && idx >= 8 ? 'md:hidden' : ''
-                        }`}
+                        className="group relative shrink-0 w-[68vw] sm:w-[44vw] md:w-auto snap-center aspect-[4/3] overflow-hidden rounded-lg bg-neutral-200 dark:bg-neutral-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400"
                     >
-                        <div className="aspect-[4/3] w-full overflow-hidden bg-neutral-100 dark:bg-neutral-800">
-                            <img
-                                src={item.src}
-                                alt={item.caption}
-                                loading="lazy"
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                            />
-                        </div>
-                        <div className="p-3">
-                            <p className="text-xs font-bold leading-snug line-clamp-2 text-neutral-900 dark:text-neutral-100">
-                                {item.caption}
-                            </p>
-                            {item.sub && (
-                                <p className="text-[11px] text-neutral-500 mt-0.5 line-clamp-1">
-                                    {item.sub}
-                                </p>
-                            )}
-                        </div>
+                        <img
+                            src={item.src}
+                            alt={item.caption || `受賞写真 ${idx + 1}`}
+                            loading="lazy"
+                            className="w-full h-full object-cover transition-opacity duration-200 group-hover:opacity-85"
+                        />
+                        {item.caption && (
+                            <span className="hidden md:flex items-end absolute inset-0 p-2.5 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 text-left">
+                                <span className="text-[11px] font-medium text-white leading-tight line-clamp-2">
+                                    {item.caption}
+                                </span>
+                            </span>
+                        )}
                     </button>
                 ))}
             </div>
 
-            {/* Lightbox Modal */}
+            {/* Lightbox */}
             {current && activeIndex !== null && (
                 <div
-                    className="fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex items-center justify-center p-4"
+                    className="fixed inset-0 z-50 bg-black/92 flex items-center justify-center p-4"
                     onClick={close}
                     onTouchStart={onTouchStart}
                     onTouchEnd={onTouchEnd}
@@ -215,43 +193,47 @@ const AwardGallery = () => {
                     <button
                         type="button"
                         onClick={(e) => { e.stopPropagation(); close(); }}
-                        className="absolute top-4 right-4 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                        className="absolute top-4 right-4 p-2 text-white/75 hover:text-white transition-colors"
                         aria-label="閉じる"
                     >
-                        <X size={22} />
+                        <X size={24} />
                     </button>
 
                     <button
                         type="button"
                         onClick={(e) => { e.stopPropagation(); prev(); }}
-                        className="absolute left-3 md:left-6 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                        className="absolute left-2 md:left-6 top-1/2 -translate-y-1/2 p-2 text-white/70 hover:text-white transition-colors"
                         aria-label="前へ"
                     >
-                        <ChevronLeft size={24} />
+                        <ChevronLeft size={28} />
                     </button>
 
                     <button
                         type="button"
                         onClick={(e) => { e.stopPropagation(); next(); }}
-                        className="absolute right-3 md:right-6 top-1/2 -translate-y-1/2 p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                        className="absolute right-2 md:right-6 top-1/2 -translate-y-1/2 p-2 text-white/70 hover:text-white transition-colors"
                         aria-label="次へ"
                     >
-                        <ChevronRight size={24} />
+                        <ChevronRight size={28} />
                     </button>
 
                     <div
-                        className="max-w-4xl w-full flex flex-col items-center gap-4"
+                        className="max-w-4xl w-full flex flex-col items-center gap-3"
                         onClick={(e) => e.stopPropagation()}
                     >
                         <img
                             src={current.src}
-                            alt={current.caption}
-                            className="max-h-[75vh] w-auto max-w-full object-contain rounded-xl shadow-2xl"
+                            alt={current.caption || `受賞写真 ${activeIndex + 1}`}
+                            className="max-h-[78vh] w-auto max-w-full object-contain"
                         />
                         <div className="text-center text-white px-4">
-                            <p className="text-sm md:text-base font-bold">{current.caption}</p>
-                            {current.sub && <p className="text-xs text-neutral-300 mt-1">{current.sub}</p>}
-                            <p className="text-xs font-mono text-neutral-400 mt-2">
+                            {current.caption && (
+                                <p className="text-sm font-medium">{current.caption}</p>
+                            )}
+                            {current.sub && (
+                                <p className="text-xs text-neutral-400 mt-0.5">{current.sub}</p>
+                            )}
+                            <p className="text-xs font-mono text-neutral-500 mt-1.5">
                                 {activeIndex + 1} / {AWARD_GALLERY.length}
                             </p>
                         </div>
