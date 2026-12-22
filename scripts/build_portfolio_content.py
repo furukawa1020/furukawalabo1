@@ -198,6 +198,7 @@ AWARDS = [
         "title_en": "11th Health & Medical Venture Award (Keio University School of Medicine) — Runner-up, Student Business Challenge",
         "detail": "慶應義塾大学医学部主催のヘルスケア領域のビジネスコンテスト。生体情報を活用したプライバシー配慮型の意思伝達基盤を提案し、書類審査・予選を経て最終審査に進出。麻布台ヒルズで開催された最終審査会にて準優勝。",
         "bullets": ["提案：「プレゼンティーズムの早期気づきを支援する意思伝達基盤」", "プロジェクト：Adaptive Menfugu", "主催：慶應義塾大学医学部"],
+        "image": "/images/awards/keio-venture-award-2026-stage.jpg",
         "links": [
             {"label": "学生部門2次予選・最終審査進出者発表", "url": "https://www.keio-antre.com/post/league-final-20261024"},
             {"label": "慶應義塾大学公式記事", "url": "https://www.keio.ac.jp/ja/med/event/20261206/"},
@@ -211,6 +212,7 @@ AWARDS = [
         "title_en": "Heroes League 2026 — Special Award",
         "detail": "Rustを用いてコンテナアプリケーションをゼロから実装するプロジェクト「Rustker」で特別賞を受賞。既存技術の内部構造を理解するための自作・再実装に挑戦。",
         "bullets": ["受賞作品：Rustker（ラスッカー）Rust製の軽くて速いコンテナアプリをゼロから作ってみた!（失敗）", "主催：一般社団法人MA"],
+        "image": "/images/awards/heroes-league-2026-rustker-cert.jpg",
         "links": [
             {"label": "公式授賞式・受賞作品一覧", "url": "https://mashupawards.connpass.com/event/401938/"},
             {"label": "ヒーローズ・リーグ公式作品一覧", "url": "https://protopedia.net/event/hl2026"},
@@ -236,6 +238,7 @@ AWARDS = [
         "title_en": "EAI MobiQuitous 2026 — Best Paper Award Runner-Up",
         "detail": "モバイル・ウェアラブル・ユビキタスコンピューティング分野の査読付き国際会議にMain Track Regular Paperとして単著論文を発表。採択論文からBest Paper候補4本が選出され、最優秀論文賞1本、準最優秀論文賞1本が表彰。学生に限定されない会議全体の論文賞において、唯一の準最優秀論文賞を受賞。",
         "bullets": ["論文：Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices", "著者：Kotaro Furukawa（単著）", "開催地：大分県別府市"],
+        "image": "/images/awards/mobiquitous-2026-stage.jpg",
         "links": [
             {"label": "論文ページ（本サイト）", "url": f"{SITE}/papers/claim-capped-biosignal-feedback-mobiquitous-2026/"},
             {"label": "金沢大学公式受賞記事（11月24日公開）", "url": "https://innov.w3.kanazawa-u.ac.jp/news/news-9559/"},

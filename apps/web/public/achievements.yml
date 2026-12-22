@@ -104,6 +104,7 @@ sections:
     - 提案：「プレゼンティーズムの早期気づきを支援する意思伝達基盤」
     - プロジェクト：Adaptive Menfugu
     - 主催：慶應義塾大学医学部
+    image: /images/awards/keio-venture-award-2026-stage.jpg
     links:
     - label: 学生部門2次予選・最終審査進出者発表
       url: https://www.keio-antre.com/post/league-final-20261024
@@ -120,6 +121,7 @@ sections:
     bullets:
     - 受賞作品：Rustker（ラスッカー）Rust製の軽くて速いコンテナアプリをゼロから作ってみた!（失敗）
     - 主催：一般社団法人MA
+    image: /images/awards/heroes-league-2026-rustker-cert.jpg
     links:
     - label: 公式授賞式・受賞作品一覧
       url: https://mashupawards.connpass.com/event/401938/
@@ -152,6 +154,7 @@ sections:
     - 論文：Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices
     - 著者：Kotaro Furukawa（単著）
     - 開催地：大分県別府市
+    image: /images/awards/mobiquitous-2026-stage.jpg
     links:
     - label: 論文ページ（本サイト）
       url: https://furukawalab.com/papers/claim-capped-biosignal-feedback-mobiquitous-2026/
