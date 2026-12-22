@@ -145,7 +145,12 @@ function buildHtml(meta: PageMeta, canonicalUrl: string): string {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${t}</title>
   <meta name="description" content="${d}">
-  <meta name="keywords" content="古川耕太郎, Kotaro Furukawa, hatake, furukawa1020, 金沢大学, Kanazawa University, ユビキタスコンピューティング, Ubiquitous Computing, プライバシー, セキュリティ, Privacy, Security, HCI, Human-Computer Interaction, STS, 科学技術社会論, Science and Technology Studies, 生理反応と主観的意味づけ, 何をいつどのように伝えるべきか, 開示制御, EAI MobiQuitous 2026, Best Paper Award Runner-Up, 準最優秀論文賞, Claim-Capped Biosignal Feedback, ICISSP 2027, RevokeRAG, ヒューマンインタフェース学会論文誌, Camerala, インタラクション2026, OpenAI Codex Student Builder Fest 2026 優勝, Poietra, U-22プログラミング・コンテスト2026, 経済産業省商務情報政策局長賞, 健康医療ベンチャー大賞 準優勝, Adaptive Menfugu, ヒーローズ・リーグ2026, Rustker, Electric Sheep 2026, THE NEXT MOVE賞, アイシン, M5Stack Global Innovation Contest 2026, M5Flick, みらい共創Award2026, SecHack365, J-StarX, 日本財団HUMAIプログラム, 技育CAMP, 異能ベーション, 技育博, ゆめみ賞, Springer Nature Gold賞, 製造業DX, プロトタイプ受託開発, 業務委託">
+  <meta name="author" content="古川耕太郎 (Kotaro Furukawa)">
+  <meta name="DC.Creator" content="Kotaro Furukawa">
+  <meta name="DC.Creator" content="古川耕太郎">
+  <meta name="DC.Creator" content="Furukawa, Kotaro">
+  <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+  <meta name="keywords" content="古川耕太郎, 古川 耕太郎, Kotaro Furukawa, Furukawa Kotaro, Furukawa, Kotaro, K. Furukawa, hatake, furukawa1020, 金沢大学, Kanazawa University, ユビキタスコンピューティング, Ubiquitous Computing, プライバシー, セキュリティ, Privacy, Security, HCI, Human-Computer Interaction, STS, 科学技術社会論, Science and Technology Studies, 生理反応と主観的意味づけ, 何をいつどのように伝えるべきか, 開示制御, EAI MobiQuitous 2026, Best Paper Award Runner-Up, 準最優秀論文賞, Claim-Capped Biosignal Feedback, ICISSP 2027, RevokeRAG, ヒューマンインタフェース学会論文誌, Camerala, 10.11184/his.28.4_449, インタラクション2026, OpenAI Codex Student Builder Fest 2026 優勝, Poietra, U-22プログラミング・コンテスト2026, 経済産業省商務情報政策局長賞, 健康医療ベンチャー大賞 準優勝, Adaptive Menfugu, ヒーローズ・リーグ2026, Rustker, Electric Sheep 2026, THE NEXT MOVE賞, アイシン, M5Stack Global Innovation Contest 2026, M5Flick, みらい共創Award2026, SecHack365, J-StarX, 日本財団HUMAIプログラム, 技育CAMP, 異能ベーション, 技育博, ゆめみ賞, Springer Nature Gold賞, 製造業DX, プロトタイプ受託開発, 業務委託">
   <meta property="og:title" content="${t}">
   <meta property="og:description" content="${d}">
   <meta property="og:image" content="${img}">
@@ -178,7 +183,8 @@ function buildHtml(meta: PageMeta, canonicalUrl: string): string {
     <h1>${t}</h1>
     <p>${d}</p>
     <section>
-      <h2>古川耕太郎（Kotaro Furukawa）概要（${AS_OF}時点）</h2>
+      <h2>古川耕太郎（Kotaro Furukawa / Furukawa, Kotaro）概要（${AS_OF}時点）</h2>
+      <p>英語論文著者名 <strong>Kotaro Furukawa</strong>（Furukawa, Kotaro / K. Furukawa）は、<strong>古川耕太郎</strong>（古川 耕太郎・金沢大学 / Kanazawa University）と同一人物です。<em>Kotaro Furukawa is the English publication name of 古川耕太郎 (Kanazawa University).</em></p>
       <p>${esc(RESEARCH_THEME_JA)}</p>
       <p>${esc(RESEARCH_THEME_EN)}</p>
     </section>

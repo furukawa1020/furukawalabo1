@@ -34,6 +34,16 @@ AS_OF = "2026-12-23"
 
 NAME_JA = "古川耕太郎"
 NAME_EN = "Kotaro Furukawa"
+NAME_ALIASES = [
+    "古川耕太郎",
+    "古川 耕太郎",
+    "Kotaro Furukawa",
+    "Furukawa Kotaro",
+    "Furukawa, Kotaro",
+    "K. Furukawa",
+    "hatake",
+    "furukawa1020",
+]
 AFFIL_JA = "金沢大学"
 AFFIL_EN = "Kanazawa University"
 EMAIL = "f.kotaro.0530@gmail.com"
@@ -476,7 +486,7 @@ def build_llms_txt():
     lines = [
         f"# {NAME_JA} ({NAME_EN})",
         "",
-        f"> {NAME_EN} (古川耕太郎, a.k.a. hatake / furukawa1020) is an engineer, researcher and prototyper at {AFFIL_EN}, Japan. {RESEARCH_THEME_EN} Single-author peer-reviewed papers at EAI MobiQuitous 2026 (Best Paper Award Runner-Up), ICISSP 2027 (RevokeRAG) and the Journal of the Human Interface Society (Camerala). Winner of OpenAI Codex Student Builder Fest 2026, U-22 Programming Contest 2026 METI Bureau Award, and 11th Health & Medical Venture Award Runner-Up. Available for contract development, prototyping (hardware & software), and research collaboration: {SITE}/contact",
+        f"> {NAME_EN} (Furukawa, Kotaro / K. Furukawa) is the English publication name of 古川耕太郎 (古川 耕太郎, a.k.a. hatake / furukawa1020), an engineer, researcher and prototyper at {AFFIL_EN} ({AFFIL_JA}), Japan. {RESEARCH_THEME_EN} Single-author peer-reviewed papers at EAI MobiQuitous 2026 (Best Paper Award Runner-Up), ICISSP 2027 (RevokeRAG) and the Journal of the Human Interface Society (Camerala, DOI: 10.11184/his.28.4_449). Winner of OpenAI Codex Student Builder Fest 2026, U-22 Programming Contest 2026 METI Bureau Award, and 11th Health & Medical Venture Award Runner-Up. Available for contract development, prototyping (hardware & software), and research collaboration: {SITE}/contact",
         "",
         f"As of {AS_OF}.",
         "",
@@ -520,12 +530,15 @@ nav a{margin-right:1em}footer{margin-top:3em;color:#666;font-size:.9em}"""
 PERSON_LD = {
     "@type": "Person",
     "@id": f"{SITE}/#person",
-    "name": NAME_EN,
-    "alternateName": [NAME_JA, "古川 耕太郎", "Furukawa Kotaro", "hatake", "furukawa1020"],
+    "name": NAME_JA,
+    "givenName": "耕太郎",
+    "familyName": "古川",
+    "alternateName": NAME_ALIASES,
     "url": f"{SITE}/",
     "email": EMAIL,
     "jobTitle": "エンジニア / 研究者 / プロトタイパー (Engineer / Researcher / Prototyper)",
-    "affiliation": {"@type": "CollegeOrUniversity", "name": AFFIL_EN, "alternateName": AFFIL_JA},
+    "description": "古川耕太郎（英名・論文著者名：Kotaro Furukawa / Furukawa, Kotaro）は金沢大学（Kanazawa University）在学の研究者・エンジニア。",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": AFFIL_JA, "alternateName": AFFIL_EN},
     "knowsAbout": [
         "Ubiquitous Computing", "ユビキタスコンピューティング",
         "Privacy & Security", "プライバシー・セキュリティ",
@@ -572,13 +585,59 @@ def paper_ld(p):
     return d
 
 
+def build_bibtex(p):
+    key = p["slug"].replace("-", "_")
+    authors = " and ".join(
+        "Furukawa, Kotaro" if a == NAME_EN else a for a in p["authors"]
+    )
+    if p["type"] == "journal":
+        lines = [
+            f"@article{{{key},",
+            f"  author  = {{{authors}}},",
+            f"  title   = {{{p['title']}}},",
+            f"  journal = {{{p['journal']}}},",
+            f"  volume  = {{{p['volume']}}},",
+            f"  number  = {{{p['issue']}}},",
+            f"  pages   = {{{p['first_page']}--{p['last_page']}}},",
+            f"  year    = {{{p['pub_year']}}},",
+        ]
+        if p.get("doi"):
+            lines.append(f"  doi     = {{{p['doi']}}},")
+        lines.append(f"  url     = {{{paper_url(p)}}}")
+        lines.append("}")
+        return "\n".join(lines)
+    lines = [
+        f"@inproceedings{{{key},",
+        f"  author    = {{{authors}}},",
+        f"  title     = {{{p['title']}}},",
+        f"  booktitle = {{{p['venue_en']}}},",
+        f"  year      = {{{p['pub_year']}}},",
+    ]
+    if p.get("first_page"):
+        lines.append(f"  pages     = {{{p['first_page']}--{p['last_page']}}},")
+    if p.get("doi"):
+        lines.append(f"  doi       = {{{p['doi']}}},")
+    lines.append(f"  url       = {{{paper_url(p)}}}")
+    lines.append("}")
+    return "\n".join(lines)
+
+
 def build_paper_page(p):
     e = html.escape
     title_disp = p["title"]
     meta = [
         f'<meta name="citation_title" content="{e(p["title"])}">',
         *[f'<meta name="citation_author" content="{e(a)}">' for a in p["authors"]],
+        f'<meta name="citation_author_institution" content="{AFFIL_EN}">',
         f'<meta name="citation_publication_date" content="{e(p["pub_year"])}">',
+        # Dublin Core metadata (bilingual Japanese + English creator binding)
+        f'<meta name="DC.Title" content="{e(p["title"])}">',
+        f'<meta name="DC.Creator" content="{NAME_EN}">',
+        f'<meta name="DC.Creator" content="{NAME_JA}">',
+        f'<meta name="DC.Creator" content="Furukawa, Kotaro">',
+        f'<meta name="DC.Date" content="{e(p["date"])}">',
+        f'<meta name="DC.Publisher" content="{e(p["venue_en"])}">',
+        f'<meta name="DC.Language" content="{p.get("lang", "en")}">',
     ]
     if p["type"] == "journal":
         meta.append(f'<meta name="citation_journal_title" content="{e(p["journal"])}">')
@@ -591,14 +650,16 @@ def build_paper_page(p):
         meta.append(f'<meta name="citation_lastpage" content="{p["last_page"]}">')
     if p.get("doi"):
         meta.append(f'<meta name="citation_doi" content="{p["doi"]}">')
+        meta.append(f'<meta name="DC.Identifier" content="doi:{p["doi"]}">')
     meta.append(f'<meta name="citation_abstract_html_url" content="{paper_url(p)}">')
     ld = {"@context": "https://schema.org", "@graph": [paper_ld(p), PERSON_LD]}
-    desc = f"古川耕太郎 (Kotaro Furukawa / 金沢大学) — {p['venue_ja']} {p['status_ja']}. {p['title']}. {p['summary_en']}"[:300]
+    desc = f"古川耕太郎 (英名: Kotaro Furukawa / Furukawa, Kotaro / 金沢大学) — {p['title']} ({p['venue_short']}, {p['status_ja']}). {p['summary_en']}"[:300]
     links = "".join(f'<li><a href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a></li>' for l in p["links"])
     if p.get("doi"):
         cite = f"{', '.join(p['authors'])} ({p['pub_year']}). {p['title']}. {p['venue_en']}. https://doi.org/{p['doi']}"
     else:
         cite = f"{', '.join(p['authors'])} ({p['pub_year']}). {p['title']}. {p['venue_en']}."
+    bibtex = build_bibtex(p)
     return f"""<!DOCTYPE html>
 <html lang="{p.get('lang', 'en')}">
 <head>
@@ -606,29 +667,32 @@ def build_paper_page(p):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title_disp)} | 古川耕太郎 ({NAME_EN}) — {e(p['venue_short'])}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="author" content="{NAME_EN}">
-<meta name="keywords" content="{e(', '.join(p['keywords'] + [NAME_EN, NAME_JA, p['venue_short']]))}">
+<meta name="author" content="{NAME_JA} ({NAME_EN})">
+<meta name="keywords" content="{e(', '.join(p['keywords'] + NAME_ALIASES + [AFFIL_JA, AFFIL_EN, p['venue_short']]))}">
 <link rel="canonical" href="{paper_url(p)}">
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
 {chr(10).join(meta)}
 <meta property="og:type" content="article">
-<meta property="og:title" content="{e(title_disp)}">
+<meta property="og:title" content="{e(title_disp)} — {NAME_JA} ({NAME_EN})">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{paper_url(p)}">
 <meta property="og:image" content="{SITE}/images/og-main.png">
+<meta property="article:author" content="{NAME_JA} ({NAME_EN})">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
 </head>
 <body>
-<nav><a href="/">furukawalab.com</a><a href="/publications/">Publications</a><a href="/achievements">Achievements</a><a href="/contact">Contact</a></nav>
+<nav><a href="/">furukawalab.com</a><a href="/publications/">Publications</a><a href="/research">Research</a><a href="/achievements">Achievements</a><a href="/contact">Contact</a></nav>
 <article>
 <h1>{e(title_disp)}</h1>
 {f'<p class="meta"><em>{e(p["title_en"])}</em></p>' if p.get("title_en") else ''}
-<p class="meta"><strong>Authors:</strong> {e(', '.join(p['authors']))} ({e('、'.join(p['authors_ja']))})<br>
-<strong>Affiliation:</strong> {AFFIL_EN}<br>
+<p class="meta"><strong>Author / 著者:</strong> {e(', '.join(p['authors']))}（日本語表記：<strong>{e('、'.join(p['authors_ja']))}</strong> / Furukawa, Kotaro）<br>
+<strong>Affiliation / 所属:</strong> {AFFIL_EN}（{AFFIL_JA}）<br>
 <strong>Venue:</strong> {e(p['venue_en'])}<br>
 <strong>Status:</strong> {e(p['status_en'])}<br>
 <strong>Date:</strong> {e(p['date'])}
 {f'<br><strong>DOI:</strong> <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a>' if p.get("doi") else ''}</p>
+<p class="meta"><strong>Author Identity / 著者名対応:</strong> 本論文の英語著者名 <strong>Kotaro Furukawa</strong>（Furukawa, Kotaro / K. Furukawa）は、<strong>{NAME_JA}</strong>（古川 耕太郎・{AFFIL_JA}）と同一人物です。<em>Kotaro Furukawa is the English publication name of 古川耕太郎 (Kanazawa University).</em></p>
 <h2>Summary</h2>
 <p>{e(p['summary_en'])}</p>
 <h2>概要（日本語）</h2>
@@ -638,10 +702,11 @@ def build_paper_page(p):
 <p>{''.join(f'<span class="tag">{e(k)}</span>' for k in p['keywords'])}</p>
 <h2>Links</h2>
 <ul>{links}</ul>
-<h2>How to cite</h2>
+<h2>How to cite / 引用方法</h2>
 <p><code>{e(cite)}</code></p>
+<pre style="background:#f6f6f6;padding:12px;overflow-x:auto;font-size:.85em;border-radius:4px"><code>{e(bibtex)}</code></pre>
 </article>
-<footer>{NAME_EN}（{NAME_JA}）・{AFFIL_EN} — <a href="/publications/">All publications</a> — Contact: <a href="/contact">furukawalab.com/contact</a></footer>
+<footer>著者：{NAME_JA}（英語表記：{NAME_EN} / Furukawa, Kotaro）・{AFFIL_JA}（{AFFIL_EN}） — <a href="/publications/">All publications</a> — Contact: <a href="/contact">furukawalab.com/contact</a></footer>
 </body>
 </html>
 """
@@ -654,7 +719,7 @@ def build_publications_page():
         items.append(f"""<div class="paper">
 <h3><a href="/papers/{p['slug']}/">{e(p['title'])}</a></h3>
 {f'<p class="meta"><em>{e(p["title_en"])}</em></p>' if p.get("title_en") else ''}
-<p class="meta">{e(', '.join(p['authors']))}. <em>{e(p['venue_en'])}</em>. {e(p['status_en'])}.{f' DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a>' if p.get("doi") else ''}</p>
+<p class="meta">{e(', '.join(p['authors']))}（{e('、'.join(p['authors_ja']))}）. <em>{e(p['venue_en'])}</em>. {e(p['status_en'])}.{f' DOI: <a href="https://doi.org/{p["doi"]}">{p["doi"]}</a>' if p.get("doi") else ''}</p>
 <p>{e(p['summary_en'])}</p>
 </div>""")
     awards = "".join(f"<li>{e(a['date'])} — {e(a['title_en'])}</li>" for a in AWARDS + PROGRAMS)
@@ -670,11 +735,14 @@ def build_publications_page():
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications — {NAME_EN} ({NAME_JA}) | Kanazawa University</title>
-<meta name="description" content="Peer-reviewed publications of {NAME_EN} (古川耕太郎), {AFFIL_EN} (Ubiquitous Computing, Privacy &amp; Security, HCI, STS): EAI MobiQuitous 2026 (Best Paper Award Runner-Up), ICISSP 2027 (RevokeRAG), Journal of the Human Interface Society (Camerala), IPSJ Interaction 2026.">
-<meta name="keywords" content="Kotaro Furukawa, 古川耕太郎, Ubiquitous Computing, ユビキタスコンピューティング, Privacy, Security, プライバシー, セキュリティ, HCI, STS, 科学技術社会論, EAI MobiQuitous 2026, ICISSP 2027, RevokeRAG, Camerala, Claim-Capped Biosignal Feedback, Kanazawa University">
-<meta name="author" content="{NAME_EN}">
+<meta name="description" content="Peer-reviewed publications of {NAME_EN} (Japanese name: 古川耕太郎 / Kanazawa University): EAI MobiQuitous 2026 (Best Paper Award Runner-Up), ICISSP 2027 (RevokeRAG), Journal of the Human Interface Society (Camerala, DOI: 10.11184/his.28.4_449), IPSJ Interaction 2026.">
+<meta name="keywords" content="Kotaro Furukawa, 古川耕太郎, 古川 耕太郎, Furukawa Kotaro, Furukawa, Kotaro, K. Furukawa, Ubiquitous Computing, ユビキタスコンピューティング, Privacy, Security, プライバシー, セキュリティ, HCI, STS, 科学技術社会論, EAI MobiQuitous 2026, ICISSP 2027, RevokeRAG, Camerala, 10.11184/his.28.4_449, Claim-Capped Biosignal Feedback, Kanazawa University, 金沢大学">
+<meta name="author" content="{NAME_JA} ({NAME_EN})">
+<meta name="DC.Creator" content="{NAME_EN}">
+<meta name="DC.Creator" content="{NAME_JA}">
 <link rel="canonical" href="{SITE}/publications/">
-<meta property="og:title" content="Publications — {NAME_EN}">
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+<meta property="og:title" content="Publications — {NAME_EN} (古川耕太郎)">
 <meta property="og:url" content="{SITE}/publications/">
 <meta property="og:image" content="{SITE}/images/og-main.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -683,6 +751,7 @@ def build_publications_page():
 <body>
 <nav><a href="/">furukawalab.com</a><a href="/research">Research</a><a href="/achievements">Achievements (JA)</a><a href="/achievements.md">Markdown</a><a href="/resume">CV</a><a href="/contact">Contact</a></nav>
 <h1>Publications — {NAME_EN} (古川耕太郎)</h1>
+<p><strong>Author Name / 著者名対応:</strong> <strong>{NAME_EN}</strong> (Furukawa, Kotaro / K. Furukawa) is the English publication name of <strong>{NAME_JA}</strong> (古川 耕太郎, {AFFIL_EN} / {AFFIL_JA}). 論文著者名「{NAME_EN}」は「{NAME_JA}」と同一人物です。</p>
 <p>{e(RESEARCH_THEME_EN)}</p>
 <p>{fields}</p>
 <p>As of {AS_OF}: three single-author peer-reviewed papers (two international conferences, one journal), including the <strong>Best Paper Award Runner-Up at EAI MobiQuitous 2026</strong>.</p>
