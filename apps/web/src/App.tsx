@@ -27,7 +27,6 @@ import { ThemeToggle } from './components/ThemeToggle';
 import { Menu, X } from 'lucide-react';
 import { SpotlightOverlay } from './components/Spotlight';
 import { UniversalAccess } from './components/UniversalAccess';
-import { HyperText } from './components/HyperText';
 import { DonationNotification } from './components/DonationNotification';
 import { SiteAgent } from './components/SiteAgent';
 import { SiteAvatar } from './components/SiteAvatar';
@@ -61,30 +60,26 @@ function App() {
         <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
             <Router>
                 <TranslateExecutor />
-                <div className="min-h-screen bg-white dark:bg-neutral-900 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] dark:bg-[radial-gradient(#ffffff05_1px,transparent_1px)] [background-size:20px_20px] text-neutral-900 dark:text-neutral-50 font-sans selection:bg-cyan-500 selection:text-white transition-colors duration-300">
+                <div className="min-h-screen bg-[#fafaf9] dark:bg-[#0c0c0d] text-neutral-900 dark:text-neutral-100 font-sans selection:bg-neutral-900 selection:text-white dark:selection:bg-neutral-100 dark:selection:text-neutral-950 transition-colors duration-200">
                     <SpotlightOverlay />
                     <UniversalAccess />
-                    <header className="fixed top-0 left-0 right-0 z-40 bg-white/80 dark:bg-neutral-900/80 backdrop-blur-md border-b border-neutral-200 dark:border-white/10 transition-colors duration-300">
-                        <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-                            <Link to="/" className="font-bold text-lg tracking-wider font-mono glitch relative hover:text-cyan-500 transition-colors" data-text="FUR.ARCHIVE" onClick={() => setMobileMenuOpen(false)}>FUR.ARCHIVE</Link>
+                    <header className="fixed top-0 left-0 right-0 z-40 bg-[#fafaf9]/90 dark:bg-[#0c0c0d]/90 backdrop-blur-sm border-b border-neutral-200 dark:border-neutral-800/80 transition-colors duration-200">
+                        <div className="container mx-auto px-6 h-14 flex items-center justify-between max-w-6xl">
+                            <Link to="/" className="font-medium text-sm tracking-[0.12em] font-mono text-neutral-900 dark:text-neutral-100 hover:opacity-60 transition-opacity" onClick={() => setMobileMenuOpen(false)}>FURUKAWALAB</Link>
 
-                            <div className="flex items-center gap-4">
+                            <div className="flex items-center gap-5">
                                 {/* Desktop Navigation */}
-                                <nav className="hidden md:flex gap-8 text-sm font-medium text-neutral-600 dark:text-neutral-400">
+                                <nav className="hidden md:flex items-center gap-6 text-[13px] font-medium text-neutral-600 dark:text-neutral-400">
                                     {navLinks.map(link => (
                                         <Link
                                             key={link.to}
                                             to={link.to}
                                             className={link.special
-                                                ? "px-4 py-2 bg-neutral-900 dark:bg-white/10 text-white dark:text-white rounded-full hover:bg-neutral-700 dark:hover:bg-white/20 transition-colors"
-                                                : "hover:text-black dark:hover:text-white transition-colors"
+                                                ? "px-3 py-1 border border-neutral-300 dark:border-neutral-700 text-neutral-800 dark:text-neutral-200 rounded-sm hover:border-neutral-900 dark:hover:border-neutral-300 transition-colors text-xs"
+                                                : "hover:text-neutral-950 dark:hover:text-white transition-colors"
                                             }
                                         >
-                                            {link.special ? (
-                                                <span>{link.label}</span>
-                                            ) : (
-                                                <HyperText>{link.label}</HyperText>
-                                            )}
+                                            <span>{link.label}</span>
                                         </Link>
                                     ))}
                                 </nav>
@@ -104,24 +99,17 @@ function App() {
                         </div>
 
                         {/* Mobile Navigation Drawer */}
-                        <div className={`md:hidden absolute top-16 left-0 right-0 bg-white dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800 transition-all duration-300 ${mobileMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0 overflow-hidden'
+                        <div className={`md:hidden absolute top-14 left-0 right-0 bg-[#fafaf9] dark:bg-[#0c0c0d] border-b border-neutral-200 dark:border-neutral-800 transition-all duration-200 ${mobileMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0 overflow-hidden'
                             }`}>
-                            <nav className="flex flex-col p-6 gap-4">
+                            <nav className="flex flex-col px-6 py-4 divide-y divide-neutral-200 dark:divide-neutral-800">
                                 {navLinks.map(link => (
                                     <Link
                                         key={link.to}
                                         to={link.to}
                                         onClick={() => setMobileMenuOpen(false)}
-                                        className={link.special
-                                            ? "px-6 py-3 bg-neutral-900 dark:bg-white/10 text-white dark:text-white rounded-full text-center font-medium hover:bg-neutral-700 dark:hover:bg-white/20 transition-colors text-sm"
-                                            : "px-6 py-3 text-neutral-600 dark:text-neutral-400 hover:text-black dark:hover:text-white hover:bg-neutral-100 dark:hover:bg-neutral-800 rounded-lg transition-colors font-medium"
-                                        }
+                                        className="py-3 text-sm font-medium text-neutral-700 dark:text-neutral-300 hover:text-neutral-950 dark:hover:text-white transition-colors"
                                     >
-                                        {link.special ? (
-                                            <span>{link.label}</span>
-                                        ) : (
-                                            <HyperText>{link.label}</HyperText>
-                                        )}
+                                        {link.label}
                                     </Link>
                                 ))}
                             </nav>

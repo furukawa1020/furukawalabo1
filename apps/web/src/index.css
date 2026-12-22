@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,13 +6,19 @@
 
 :root {
   --font-sans: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 body {
   font-family: var(--font-sans);
   line-height: 1.75;
-  image-rendering: -webkit-optimize-contrast;
-  /* For clearer images */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
 }
 
 h1,
@@ -22,7 +28,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-sans);
-  letter-spacing: 0.05em;
+  letter-spacing: -0.015em;
 }
 
 /* Universal Access Overrides */

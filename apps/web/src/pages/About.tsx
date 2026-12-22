@@ -19,7 +19,6 @@ export const About = () => {
         axios.get(file)
             .then(res => {
                 const raw = res.data;
-                // Remove frontmatter
                 const body = raw.replace(/^---[\s\S]*?---/, '');
                 setContent(body);
             })
@@ -29,54 +28,45 @@ export const About = () => {
     return (
         <>
             <SEO title={t('about.title')} description={t('about.vision')} />
-            <div className="min-h-screen bg-neutral-900 text-white pt-32 pb-24">
-                <div className="container mx-auto px-6 max-w-5xl">
-                    {/* Header Section */}
-                    <div className="mb-16">
-                        <h1 className="text-5xl md:text-7xl font-black mb-8 tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-400">
-                            {t('about.title')}
-                        </h1>
-                        <p className="text-xl md:text-2xl text-neutral-300 font-bold leading-relaxed border-l-8 border-cyan-500 pl-6 py-2">
-                            {t('about.vision')}
-                        </p>
+            <div className="container mx-auto px-6 max-w-5xl pt-28 pb-24">
+                <header className="pb-10 border-b border-neutral-200 dark:border-neutral-800 mb-14">
+                    <p className="font-mono text-xs uppercase tracking-[0.14em] text-neutral-500 dark:text-neutral-400 mb-2">
+                        Profile
+                    </p>
+                    <h1 className="text-3xl md:text-5xl font-bold tracking-tight text-neutral-950 dark:text-neutral-50 mb-4">
+                        {t('about.title')}
+                    </h1>
+                    <p className="text-base md:text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl leading-relaxed">
+                        {t('about.vision')}
+                    </p>
+                </header>
+
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-14">
+                    <div className="lg:col-span-8">
+                        <article className="prose prose-sm md:prose-base dark:prose-invert max-w-none
+                            prose-headings:font-semibold prose-headings:tracking-tight
+                            prose-p:leading-relaxed prose-p:text-neutral-700 dark:prose-p:text-neutral-300
+                            prose-li:text-neutral-700 dark:prose-li:text-neutral-300
+                            prose-a:text-cyan-700 dark:prose-a:text-cyan-400 prose-a:underline-offset-4">
+                            <ReactMarkdown rehypePlugins={[rehypeRaw]}>{content}</ReactMarkdown>
+                        </article>
                     </div>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                        {/* Main Content - Card Style */}
-                        <div className="lg:col-span-8 space-y-12">
-                            <article className="bg-neutral-800/50 backdrop-blur-sm p-8 md:p-12 rounded-3xl border border-neutral-700 shadow-2xl">
-                                <div className="prose prose-lg prose-invert max-w-none 
-                                    prose-headings:font-bold prose-headings:text-cyan-300 mr-2
-                                    prose-p:text-lg prose-p:leading-loose prose-p:text-neutral-200
-                                    prose-li:text-lg prose-li:text-neutral-200
-                                    prose-strong:text-white prose-strong:bg-neutral-700/50 prose-strong:px-1 prose-strong:rounded
-                                    prose-a:text-cyan-400 prose-a:no-underline hover:prose-a:underline hover:prose-a:text-cyan-300">
-                                    <ReactMarkdown rehypePlugins={[rehypeRaw]}>{content}</ReactMarkdown>
-                                </div>
-                            </article>
-
-                            {/* Skills / Keywords Section could go here */}
+                    <aside className="lg:col-span-4 lg:border-l lg:border-neutral-200 dark:lg:border-neutral-800 lg:pl-8 space-y-10">
+                        <div>
+                            <h3 className="text-xs font-mono uppercase tracking-[0.14em] text-neutral-500 dark:text-neutral-400 mb-4">
+                                {t('about.connect')}
+                            </h3>
+                            <SocialLinks variant="default" />
                         </div>
 
-                        {/* Sidebar - Quick Access */}
-                        <div className="lg:col-span-4 space-y-8">
-                            <div className="bg-neutral-800/80 p-8 rounded-3xl border border-neutral-700 sticky top-32">
-                                <h3 className="text-xl font-bold mb-6 flex items-center gap-3 text-cyan-400">
-                                    <span className="p-2 bg-cyan-900/30 rounded-lg">{t('about.connect')}</span>
-                                </h3>
-                                <div className="flex justify-center">
-                                    <SocialLinks variant="default" />
-                                </div>
-
-                                <div className="mt-8 pt-8 border-t border-neutral-700">
-                                    <h3 className="text-xl font-bold mb-6 flex items-center gap-3 text-purple-400">
-                                        <span className="p-2 bg-purple-900/30 rounded-lg">{t('about.media')}</span>
-                                    </h3>
-                                    <MediaLinks className="!grid-cols-1" />
-                                </div>
-                            </div>
+                        <div className="pt-8 border-t border-neutral-200 dark:border-neutral-800">
+                            <h3 className="text-xs font-mono uppercase tracking-[0.14em] text-neutral-500 dark:text-neutral-400 mb-4">
+                                {t('about.media')}
+                            </h3>
+                            <MediaLinks className="!grid-cols-1" />
                         </div>
-                    </div>
+                    </aside>
                 </div>
             </div>
         </>
