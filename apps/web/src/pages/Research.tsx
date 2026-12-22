@@ -115,21 +115,20 @@ export const Research = () => {
                         <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">
                             {t('research.title')}
                         </h1>
-                        <p className="text-xl md:text-2xl text-neutral-300 font-bold leading-relaxed border-l-8 border-purple-500 pl-6 py-2">
+                        <p className="text-xl md:text-2xl text-neutral-300 font-bold leading-relaxed py-2">
                             {t('research.subtitle')}
                         </p>
-                        {/* Research Fields & Keywords (plain text, no pill badges) */}
-                        <p className="mt-5 pl-6 text-xs md:text-sm text-neutral-400 leading-relaxed">
-                            <span className="text-neutral-500 mr-2">キーワード：</span>
+                        {/* Research Fields & Keywords */}
+                        <div className="mt-6 flex flex-wrap gap-2">
                             {RESEARCH_FIELDS.map((f, idx) => (
-                                <span key={idx}>
-                                    {f.ja}
-                                    {idx < RESEARCH_FIELDS.length - 1 && (
-                                        <span className="text-neutral-600 mx-2">/</span>
-                                    )}
+                                <span
+                                    key={idx}
+                                    className="px-3 py-1.5 text-xs font-bold rounded-full bg-purple-950/70 text-purple-200 border border-purple-700/70"
+                                >
+                                    {f.ja} <span className="text-purple-400 font-normal">/ {f.en}</span>
                                 </span>
                             ))}
-                        </p>
+                        </div>
                     </div>
 
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
