@@ -68,9 +68,9 @@ type PageMeta = { title: string; description: string; image?: string; bodyMd: st
 function getPageMeta(pathname: string): PageMeta {
   if (pathname === "/" || pathname === "") {
     return {
-      title: "古川耕太郎 (Kotaro Furukawa) 公式サイト | Furukawa Archive OS — ユビキタスコンピューティング・プライバシー・HCI・STS研究者・エンジニア",
-      description: `古川耕太郎（Kotaro Furukawa / 金沢大学）の公式サイト。ユビキタスコンピューティング、プライバシー・セキュリティ、HCI、STSの横断領域で「生理反応と主観的意味づけのズレ」「何を・いつ・どのように伝えるべきか」を研究。EAI MobiQuitous 2026 準最優秀論文賞、ICISSP 2027単著採択(RevokeRAG)、HI学会論文誌単著(Camerala)、OpenAI Codex優勝、U-22経産省局長賞、健康医療ベンチャー大賞準優勝。`,
-      bodyMd: ACHIEVEMENTS_MD,
+      title: "古川耕太郎 (Kotaro Furukawa) | EAI MobiQuitous 2026 準最優秀論文賞・Camerala・RevokeRAG",
+      description: `古川耕太郎（Kotaro Furukawa / 金沢大学）の公式サイト。査読付き単著論文3本：EAI MobiQuitous 2026 Best Paper Award Runner-Up（準最優秀論文賞・金沢大学公式受賞記事掲載）、ヒューマンインタフェース学会論文誌「Camerala」(DOI: 10.11184/his.28.4_449)、ICISSP 2027「RevokeRAG」。ユビキタスコンピューティング・プライバシー・セキュリティ・HCI・STS研究、OpenAI Codex優勝、U-22経産省局長賞、健康医療ベンチャー大賞準優勝。`,
+      bodyMd: `## 古川耕太郎（Kotaro Furukawa）の代表的な論文・公式受賞記事\n- **EAI MobiQuitous 2026 Best Paper Award Runner-Up（準最優秀論文賞・単著）**: Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices — [金沢大学公式受賞記事](https://innov.w3.kanazawa-u.ac.jp/news/news-9559/) / [論文ページ](${BASE_URL}/papers/claim-capped-biosignal-feedback-mobiquitous-2026/)\n- **ヒューマンインタフェース学会論文誌（査読付き単著掲載）**: Camerala: An Edge-Side, Browser-Native Framework for Remote Psychophysiological Experiments — [DOI: 10.11184/his.28.4_449](https://doi.org/10.11184/his.28.4_449) / [論文ページ](${BASE_URL}/papers/camerala-his-2026/)\n- **ICISSP 2027（査読付き単著採択）**: RevokeRAG: Exact Reuse after Access Revocation in Stateful Retrieval-Augmented Generation — [論文ページ](${BASE_URL}/papers/revokerag-icissp-2027/)\n\n${ACHIEVEMENTS_MD}`,
     };
   }
   if (pathname.startsWith("/achievements") || pathname.startsWith("/resume")) {

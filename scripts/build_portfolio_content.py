@@ -531,12 +531,23 @@ PERSON_LD = {
         "Privacy & Security", "プライバシー・セキュリティ",
         "Human-Computer Interaction (HCI)", "HCI",
         "Science and Technology Studies (STS)", "STS", "科学技術社会論",
+        "Camerala", "EAI MobiQuitous 2026", "Claim-Capped Biosignal Feedback", "RevokeRAG", "ICISSP 2027",
         "Biosignal Feedback", "生体信号処理", "生理反応と主観的意味づけ",
         "Disclosure Control", "情報提示設計（何を・いつ・どのように伝えるべきか）",
         "Retrieval-Augmented Generation (RAG)", "Access Revocation",
         "Wearable Computing", "Prototyping", "製造業DX", "受託開発",
     ],
-    "sameAs": ["https://github.com/furukawa1020", "https://twitter.com/HATAKE55555", "https://protopedia.net/prototyper/hatake"],
+    "sameAs": [
+        "https://github.com/furukawa1020",
+        "https://twitter.com/HATAKE55555",
+        "https://protopedia.net/prototyper/hatake",
+        "https://innov.w3.kanazawa-u.ac.jp/news/news-9559/",
+        "https://doi.org/10.11184/his.28.4_449",
+    ],
+    "subjectOf": [
+        {"@type": "NewsArticle", "name": p["title"], "url": p["url"], "datePublished": p["date"]}
+        for p in PRESS_ARTICLES
+    ],
 }
 
 
@@ -582,7 +593,7 @@ def build_paper_page(p):
         meta.append(f'<meta name="citation_doi" content="{p["doi"]}">')
     meta.append(f'<meta name="citation_abstract_html_url" content="{paper_url(p)}">')
     ld = {"@context": "https://schema.org", "@graph": [paper_ld(p), PERSON_LD]}
-    desc = f"{p['title']} — {', '.join(p['authors'])}, {p['venue_short']}. {p['summary_en']}"[:300]
+    desc = f"古川耕太郎 (Kotaro Furukawa / 金沢大学) — {p['venue_ja']} {p['status_ja']}. {p['title']}. {p['summary_en']}"[:300]
     links = "".join(f'<li><a href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a></li>' for l in p["links"])
     if p.get("doi"):
         cite = f"{', '.join(p['authors'])} ({p['pub_year']}). {p['title']}. {p['venue_en']}. https://doi.org/{p['doi']}"
@@ -593,7 +604,7 @@ def build_paper_page(p):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title_disp)} | {NAME_EN} ({NAME_JA})</title>
+<title>{e(title_disp)} | 古川耕太郎 ({NAME_EN}) — {e(p['venue_short'])}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="author" content="{NAME_EN}">
 <meta name="keywords" content="{e(', '.join(p['keywords'] + [NAME_EN, NAME_JA, p['venue_short']]))}">

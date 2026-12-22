@@ -81,7 +81,17 @@ export const SEO = ({
                         "https://twitter.com/HATAKE55555",
                         "https://github.com/furukawa1020",
                         "https://protopedia.net/prototyper/hatake",
-                        "https://www.instagram.com/ko1020/"
+                        "https://www.instagram.com/ko1020/",
+                        "https://innov.w3.kanazawa-u.ac.jp/news/news-9559/",
+                        "https://doi.org/10.11184/his.28.4_449"
+                    ],
+                    "subjectOf": [
+                        { "@type": "NewsArticle", "name": "金沢大学公式受賞記事: EAI MobiQuitous 2026 Best Paper Award Runner-Up", "url": "https://innov.w3.kanazawa-u.ac.jp/news/news-9559/" },
+                        { "@type": "ScholarlyArticle", "name": "Camerala: An Edge-Side, Browser-Native Framework for Remote Psychophysiological Experiments", "url": "https://doi.org/10.11184/his.28.4_449" },
+                        { "@type": "NewsArticle", "name": "慶應義塾大学公式記事: 第11回健康医療ベンチャー大賞", "url": "https://www.keio.ac.jp/ja/med/event/20261206/" },
+                        { "@type": "NewsArticle", "name": "OpenAI The Edu Prompt Issue 6: Codex Student Builder Fest 2026", "url": "https://edunewsletter.openai.com/p/the-edu-prompt-issue-6" },
+                        { "@type": "NewsArticle", "name": "株式会社アイシン公式ニュース: Electric Sheep 2026", "url": "https://www.aisin.com/jp/news/2026/010772.html" },
+                        { "@type": "NewsArticle", "name": "U-22プログラミング・コンテスト2026 経済産業省商務情報政策局長賞", "url": "https://prtimes.jp/main/html/rd/p/000000260.000013310.html" }
                     ]
                 })}
             </script>

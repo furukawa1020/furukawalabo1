@@ -92,7 +92,7 @@
         "all_categories": "All"
     },
     "seo": {
-        "default_title": "Kotaro Furukawa Official Site | Furukawa Archive OS",
-        "default_description": "Official website and portfolio of Kotaro Furukawa. Archiving activities and outputs in various fields including Research, Development, Design, and Writing."
+        "default_title": "Kotaro Furukawa (古川耕太郎) | EAI MobiQuitous 2026 Runner-Up · Camerala · RevokeRAG",
+        "default_description": "Official site of Kotaro Furukawa (古川耕太郎, Kanazawa University). Three single-author peer-reviewed papers: EAI MobiQuitous 2026 Best Paper Award Runner-Up, Camerala (J. Human Interface Society, DOI: 10.11184/his.28.4_449), and RevokeRAG (ICISSP 2027). Ubiquitous Computing, Privacy & Security, HCI, STS."
     }
 }

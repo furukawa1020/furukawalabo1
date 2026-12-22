@@ -18,8 +18,7 @@ export const Home = () => {
             {/* Hero Section */}
             <section className="relative h-screen flex items-center justify-center overflow-hidden">
                 <h1 className="sr-only">
-                    古川耕太郎 (Kotaro Furukawa) - Portfolio.
-                    HATAKE / 金沢大学 / ユビキタスコンピューティング / プライバシー・セキュリティ / HCI / STS / EAI MobiQuitous 2026 準最優秀論文賞 / ICISSP 2027 / ヒューマンインタフェース学会論文誌 / OpenAI Codex 優勝 / U-22 経産省局長賞 / 健康医療ベンチャー大賞 準優勝
+                    古川耕太郎 (Kotaro Furukawa) — 金沢大学 / EAI MobiQuitous 2026 Best Paper Award Runner-Up（準最優秀論文賞・Claim-Capped Biosignal Feedback） / Camerala（ヒューマンインタフェース学会論文誌 単著 DOI: 10.11184/his.28.4_449） / RevokeRAG（ICISSP 2027 単著採択） / ユビキタスコンピューティング / プライバシー・セキュリティ / HCI / STS / OpenAI Codex 優勝 / U-22 経産省局長賞 / 健康医療ベンチャー大賞 準優勝
                 </h1>
                 <div className="absolute inset-0 bg-grid-slate-200/50 dark:bg-grid-slate-800/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))]" />
                 <div className="container mx-auto px-6 relative z-10 text-center">
