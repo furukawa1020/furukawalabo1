@@ -78,6 +78,7 @@ export const SEO = ({
                         "description": "ユビキタスコンピューティング・プライバシー・セキュリティ・HCI・STS研究、製造業DXでのソフトウェア開発実務、ハードウェアおよびソフトウェア両面でのプロトタイプ受託開発・業務委託を受け付けています。"
                     },
                     "sameAs": [
+                        "https://researchmap.jp/kotaro-furukawa",
                         "https://twitter.com/HATAKE55555",
                         "https://github.com/furukawa1020",
                         "https://protopedia.net/prototyper/hatake",

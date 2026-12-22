@@ -47,5 +47,6 @@ Ubiquitous Computing, Privacy & Security, Human-Computer Interaction (HCI), Scie
 - [Resume / CV](https://furukawalab.com/resume)
 - [Research](https://furukawalab.com/research)
 - [Contact](https://furukawalab.com/contact)
+- [researchmap](https://researchmap.jp/kotaro-furukawa)
 - [GitHub](https://github.com/furukawa1020)
 - [ProtoPedia](https://protopedia.net/prototyper/hatake)

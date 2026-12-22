@@ -47,6 +47,7 @@ NAME_ALIASES = [
 AFFIL_JA = "金沢大学"
 AFFIL_EN = "Kanazawa University"
 EMAIL = "f.kotaro.0530@gmail.com"
+RESEARCHMAP = "https://researchmap.jp/kotaro-furukawa"
 
 RESEARCH_FIELDS_JA = [
     "ユビキタスコンピューティング（Ubiquitous Computing）",
@@ -463,6 +464,7 @@ def build_markdown(sections):
         f"# {NAME_JA}（{NAME_EN}）実績・研究一覧 / Achievements & Publications",
         "",
         f"{AS_OF} 時点。{NAME_JA}（{NAME_EN} / hatake / furukawa1020）は{AFFIL_JA}在学のエンジニア・研究者・プロトタイパー。",
+        f"researchmap: {RESEARCHMAP}",
         RESEARCH_THEME_JA,
         f"受託開発・業務委託・プロトタイプ開発・共同研究・採用のご相談: {SITE}/contact （{EMAIL}）",
         "",
@@ -514,6 +516,7 @@ def build_llms_txt():
         f"- [Resume / CV]({SITE}/resume)",
         f"- [Research]({SITE}/research)",
         f"- [Contact]({SITE}/contact)",
+        f"- [researchmap]({RESEARCHMAP})",
         "- [GitHub](https://github.com/furukawa1020)",
         "- [ProtoPedia](https://protopedia.net/prototyper/hatake)",
         "",
@@ -551,6 +554,7 @@ PERSON_LD = {
         "Wearable Computing", "Prototyping", "製造業DX", "受託開発",
     ],
     "sameAs": [
+        RESEARCHMAP,
         "https://github.com/furukawa1020",
         "https://twitter.com/HATAKE55555",
         "https://protopedia.net/prototyper/hatake",
@@ -706,7 +710,7 @@ def build_paper_page(p):
 <p><code>{e(cite)}</code></p>
 <pre style="background:#f6f6f6;padding:12px;overflow-x:auto;font-size:.85em;border-radius:4px"><code>{e(bibtex)}</code></pre>
 </article>
-<footer>著者：{NAME_JA}（英語表記：{NAME_EN} / Furukawa, Kotaro）・{AFFIL_JA}（{AFFIL_EN}） — <a href="/publications/">All publications</a> — Contact: <a href="/contact">furukawalab.com/contact</a></footer>
+<footer>著者：{NAME_JA}（英語表記：{NAME_EN} / Furukawa, Kotaro）・{AFFIL_JA}（{AFFIL_EN}） — <a href="{RESEARCHMAP}" rel="noopener">researchmap</a> — <a href="/publications/">All publications</a> — Contact: <a href="/contact">furukawalab.com/contact</a></footer>
 </body>
 </html>
 """
@@ -761,7 +765,7 @@ def build_publications_page():
 <ul>{awards}</ul>
 <h2>Official announcements &amp; press</h2>
 <ul>{press}</ul>
-<footer>Full list (Japanese): <a href="/achievements">furukawalab.com/achievements</a> · Markdown: <a href="/achievements.md">achievements.md</a> · For AI: <a href="/llms.txt">llms.txt</a><br>
+<footer>Full list (Japanese): <a href="/achievements">furukawalab.com/achievements</a> · <a href="{RESEARCHMAP}" rel="noopener">researchmap</a> · Markdown: <a href="/achievements.md">achievements.md</a> · For AI: <a href="/llms.txt">llms.txt</a><br>
 Contract development, prototyping and research collaboration: <a href="/contact">furukawalab.com/contact</a></footer>
 </body>
 </html>

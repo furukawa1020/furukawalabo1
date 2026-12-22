@@ -161,12 +161,22 @@ export const Research = () => {
                                         <BookOpen size={22} />
                                         論文・発表一覧（Publications）
                                     </h2>
-                                    <a
-                                        href="/publications/"
-                                        className="text-xs font-bold text-cyan-400 hover:underline flex items-center gap-1"
-                                    >
-                                        English Publications Page <ExternalLink size={12} />
-                                    </a>
+                                    <div className="flex items-center gap-4 flex-wrap">
+                                        <a
+                                            href="https://researchmap.jp/kotaro-furukawa"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="text-xs font-bold text-emerald-400 hover:underline flex items-center gap-1"
+                                        >
+                                            researchmap <ExternalLink size={12} />
+                                        </a>
+                                        <a
+                                            href="/publications/"
+                                            className="text-xs font-bold text-cyan-400 hover:underline flex items-center gap-1"
+                                        >
+                                            English Publications Page <ExternalLink size={12} />
+                                        </a>
+                                    </div>
                                 </div>
                                 <div className="space-y-6">
                                     {PUBLICATIONS.map((p, idx) => (

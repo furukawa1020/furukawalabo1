@@ -1,6 +1,7 @@
 # 古川耕太郎（Kotaro Furukawa）実績・研究一覧 / Achievements & Publications
 
 2026-12-23 時点。古川耕太郎（Kotaro Furukawa / hatake / furukawa1020）は金沢大学在学のエンジニア・研究者・プロトタイパー。
+researchmap: https://researchmap.jp/kotaro-furukawa
 「生理反応と主観的意味づけのズレ（可変性）」および「生体信号や機微情報を、何を・いつ・どのように伝えるべきか（情報提示・開示制御・プライバシー校正・権限撤回）」を軸に、ユビキタスコンピューティング、プライバシー・セキュリティ、HCI、STS（科学技術社会論）の横断領域で研究を行っている。
 受託開発・業務委託・プロトタイプ開発・共同研究・採用のご相談: https://furukawalab.com/contact （f.kotaro.0530@gmail.com）
 

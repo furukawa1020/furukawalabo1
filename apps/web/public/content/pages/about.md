@@ -14,6 +14,7 @@
 - **Email**: [f.kotaro.0530@gmail.com](mailto:f.kotaro.0530@gmail.com)
 - **X (Twitter)**: [@HATAKE55555](https://x.com/HATAKE55555)
 - **GitHub**: [furukawa1020](https://github.com/furukawa1020)
+- **researchmap**: [kotaro-furukawa](https://researchmap.jp/kotaro-furukawa)
 - **Protopedia**: [hatake](https://protopedia.net/prototyper/hatake)
 
 ---

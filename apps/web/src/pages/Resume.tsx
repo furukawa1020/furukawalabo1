@@ -119,6 +119,9 @@ export const Resume = () => {
                             <a href="https://github.com/furukawa1020" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-black">
                                 <Github size={13} /> furukawa1020
                             </a>
+                            <a href="https://researchmap.jp/kotaro-furukawa" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:text-black">
+                                <ExternalLink size={13} /> researchmap
+                            </a>
                             <a href="https://furukawalab.com/contact" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-blue-700 hover:text-blue-900 font-medium">
                                 <ExternalLink size={13} /> 仕事・採用のご相談はContactより受け付けています
                             </a>

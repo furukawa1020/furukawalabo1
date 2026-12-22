@@ -193,6 +193,7 @@ function buildHtml(meta: PageMeta, canonicalUrl: string): string {
     </section>
   </main>
   <footer>
+    <p>researchmap: <a href="https://researchmap.jp/kotaro-furukawa">https://researchmap.jp/kotaro-furukawa</a></p>
     <p>English Publications: <a href="${BASE_URL}/publications/">${BASE_URL}/publications/</a></p>
     <p>Contact: <a href="${BASE_URL}/contact">${BASE_URL}/contact</a> (f.kotaro.0530@gmail.com)</p>
     <p>GitHub: <a href="https://github.com/furukawa1020">https://github.com/furukawa1020</a></p>
