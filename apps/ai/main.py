@@ -61,8 +61,8 @@ async def lifespan(app: FastAPI):
         except Exception as e:
             print(f"Failed to load {f}: {e}")
 
-    # Limit context to ~15k chars to stay within Gemini token limits
-    knowledge_base = "\n\n---\n\n".join(texts)[:15000]
+    # Generous context so 00_achievements_latest.md, papers, and profile all fit
+    knowledge_base = "\n\n---\n\n".join(texts)[:45000]
     print(f"Loaded {len(texts)} content files ({len(knowledge_base)} chars)")
 
     if GEMINI_API_KEY:

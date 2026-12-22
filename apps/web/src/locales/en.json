@@ -9,24 +9,44 @@
     "highlights": {
         "title": "Highlights",
         "mobiquitous": {
-            "title": "EAI MobiQuitous 2026",
-            "desc": "Regular Paper Accepted (Solo) · Awaiting DOI"
+            "title": "EAI MobiQuitous 2026 Runner-Up",
+            "desc": "Best Paper Award Runner-Up (Single-author Main Track Regular Paper)"
+        },
+        "openai": {
+            "title": "OpenAI Codex Builder Fest Winner",
+            "desc": "Grand Prize with Team Poietra (250+ teams) — Invited to OpenAI DevDay [2026] SF"
+        },
+        "u22": {
+            "title": "U-22 Programming Contest 2026",
+            "desc": "METI Director-General Award (Product) — Poietra"
+        },
+        "keio": {
+            "title": "11th Health & Medical Venture Award",
+            "desc": "Runner-Up, Student Business Challenge (Keio Univ. School of Medicine)"
+        },
+        "his": {
+            "title": "Journal of HI Society (Solo Paper)",
+            "desc": "Camerala — Vol. 28, No. 4, pp. 449–458 (DOI: 10.11184/his.28.4_449)"
+        },
+        "icissp": {
+            "title": "ICISSP 2027 Accepted (Solo Paper)",
+            "desc": "RevokeRAG: Exact Reuse after Access Revocation in Stateful RAG (Oral)"
         },
         "interaction": {
             "title": "Interaction 2026",
             "desc": "Selected for Interactive Presentation (Premium)"
         },
         "sechack": {
-            "title": "SecHack365'26",
-            "desc": "Research-driven Course (Participating)"
+            "title": "SecHack365 '26 (NICT)",
+            "desc": "Research-Driven Course Selected Trainee (PCAE)"
         },
         "gikihaku": {
             "title": "Gikihaku 2025",
             "desc": "Yumemi Inc. Corporate Award / Sponsor Award"
         },
         "m5stack": {
-            "title": "M5Stack GIC 2026",
-            "desc": "Special Mentions - Game Innovation Award"
+            "title": "M5Stack GIC 2026 Award",
+            "desc": "Special Mentions - Game Innovation Award (M5Flick)"
         },
         "github": {
             "title": "GitHub Activity",
@@ -45,7 +65,7 @@
     },
     "research": {
         "title": "Research",
-        "subtitle": "Physiological Reaction & Subjective Meaning",
+        "subtitle": "Physiological-Subjective Gap × What, When, and How to Convey Information",
         "featured": "Featured",
         "interview_link": "Click here for detailed interviews about the research"
     },

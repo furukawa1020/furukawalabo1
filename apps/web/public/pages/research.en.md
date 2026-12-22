@@ -9,9 +9,9 @@ description: "Variability of Physiological Reactions and Subjective Meaning-Maki
 ![Research Plan](/images/research_poster_v2.png)
 
 ## Overview
-Even with the same physiological reaction, people interpret it as different meanings such as anxiety or challenge. This research premises this variability and does not aim to accurately measure or estimate physiological reactions themselves, but treats them as a "structure where differences in meaning-making arise." Through meta-review and analysis of existing physiology-subjectivity datasets, we organize the conditions under which the relationship between physiological reactions and subjective meaning holds or breaks. Based on these findings, we aim to systematize sensing, algorithms, interfaces, and behavioral changes from the perspective of "meaning-making" and build a "Science of Meaning-Making."
+Even with the same physiological reaction, people interpret it as different meanings such as anxiety or challenge. Premised on this gap between physiological reactions and subjective meaning-making, my research also investigates **what, when, and how sensitive and biosignal information should be conveyed or disclosed** — including claim-capped biosignal feedback, privacy-calibrated self-observation, edge-side browser-native psychophysiological sensing without raw video transmission, and exact state reuse after access revocation in stateful RAG. Bridging **Ubiquitous Computing, Privacy & Security, Human-Computer Interaction (HCI), and Science and Technology Studies (STS)**, I aim to systematize sensing, algorithms, disclosure control, and externalization interfaces toward a "Science of Meaning-Making."
 
-**Keywords**: HCI, Physiological Reaction, Meaning-Making, Cognitive Appraisal, Stress, Externalization Interface, Variability, Behavioral Change
+**Research Fields & Keywords**: Ubiquitous Computing, Privacy & Security, Human-Computer Interaction (HCI), Science and Technology Studies (STS), Biosignals, Physiological Reaction, Subjective Meaning-Making, Disclosure Control (What, When, and How to Convey), Wearable Computing, Externalization Interface, RAG Security, Access Revocation
 
 ---
 

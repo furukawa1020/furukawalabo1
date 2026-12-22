@@ -9,24 +9,44 @@
     "highlights": {
         "title": "ハイライト",
         "mobiquitous": {
-            "title": "EAI MobiQuitous 2026",
-            "desc": "Regular Paper 採択（単著）・DOI取得待ち"
+            "title": "EAI MobiQuitous 2026 準最優秀論文賞",
+            "desc": "Best Paper Award Runner-Up（単著 Regular Paper・会議全体で唯一の準最優秀論文賞）"
+        },
+        "openai": {
+            "title": "OpenAI Codex 開発祭 2026 優勝",
+            "desc": "チーム Poietra で優勝（応募250+チーム）— OpenAI DevDay [2026] SF 招待"
+        },
+        "u22": {
+            "title": "U-22プロコン2026 経産省局長賞",
+            "desc": "経済産業省商務情報政策局長賞（プロダクト）「Poietra」"
+        },
+        "keio": {
+            "title": "第11回健康医療ベンチャー大賞 準優勝",
+            "desc": "慶應義塾大学医学部主催・学生ビジネスチャレンジ部門（Adaptive Menfugu）"
+        },
+        "his": {
+            "title": "HI学会論文誌 査読付き単著掲載",
+            "desc": "「Camerala」Vol. 28, No. 4, pp. 449–458（DOI: 10.11184/his.28.4_449）"
+        },
+        "icissp": {
+            "title": "ICISSP 2027 査読付き単著採択",
+            "desc": "「RevokeRAG」Short Paper・口頭発表（アクセス権限撤回後の状態保持型RAG再利用）"
         },
         "interaction": {
             "title": "Interaction 2026",
             "desc": "インタラクティブ発表（プレミアム）採択"
         },
         "sechack": {
-            "title": "SecHack365'26",
-            "desc": "研究駆動コース 参加中"
+            "title": "SecHack365 '26 研究駆動コース",
+            "desc": "NICT主催セキュリティイノベーター育成プログラム採択（PCAE研究）"
         },
         "gikihaku": {
             "title": "技育博2025",
             "desc": "株式会社ゆめみ企業賞 / スポンサー賞 受賞"
         },
         "m5stack": {
-            "title": "M5Stack GIC 2026",
-            "desc": "Special Mentions - Game Innovation Award 獲得"
+            "title": "M5Stack GIC 2026 受賞",
+            "desc": "Special Mentions - Game Innovation Award（M5Flick）"
         },
         "github": {
             "title": "GitHub Activity",
@@ -45,7 +65,7 @@
     },
     "research": {
         "title": "Research",
-        "subtitle": "生理反応と主観的意味づけの可変性",
+        "subtitle": "生理反応と主観的意味づけのズレ × 何を・いつ・どのように伝えるべきか",
         "featured": "Featured",
         "interview_link": "研究に関する詳細なインタビュー記事はこちら"
     },

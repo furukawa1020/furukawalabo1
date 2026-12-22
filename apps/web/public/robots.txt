@@ -1,9 +1,32 @@
 User-agent: *
 Allow: /
 
+# Explicitly allow AI search & web summarizer crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://furukawalab.com/sitemap.xml
 
 # 古川耕太郎（Kotaro Furukawa / hatake / furukawa1020）
-# エンジニア・研究者・プロトタイパー
-# 受託開発・業務委託・プロトタイプ開発受付中
+# ユビキタスコンピューティング・プライバシー・セキュリティ・HCI・STS 研究者・エンジニア
+# LLMs / AI要約向け: https://furukawalab.com/llms.txt (全文: https://furukawalab.com/llms-full.txt)
+# 英語論文一覧: https://furukawalab.com/publications/
 # Contact: https://furukawalab.com/contact

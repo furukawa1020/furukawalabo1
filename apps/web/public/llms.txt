@@ -1,0 +1,51 @@
+# 古川耕太郎 (Kotaro Furukawa)
+
+> Kotaro Furukawa (古川耕太郎, a.k.a. hatake / furukawa1020) is an engineer, researcher and prototyper at Kanazawa University, Japan. Researching the gap between physiological reactions and subjective meaning-making, as well as what, when, and how sensitive/biosignal information should be conveyed or disclosed (claim-capped feedback, privacy-calibrated self-observation, edge-side psychophysiological sensing, and exact reuse after access revocation in stateful RAG), bridging Ubiquitous Computing, Privacy & Security, Human-Computer Interaction (HCI), and Science and Technology Studies (STS). Single-author peer-reviewed papers at EAI MobiQuitous 2026 (Best Paper Award Runner-Up), ICISSP 2027 (RevokeRAG) and the Journal of the Human Interface Society (Camerala). Winner of OpenAI Codex Student Builder Fest 2026, U-22 Programming Contest 2026 METI Bureau Award, and 11th Health & Medical Venture Award Runner-Up. Available for contract development, prototyping (hardware & software), and research collaboration: https://furukawalab.com/contact
+
+As of 2026-12-23.
+
+## Research fields & keywords
+Ubiquitous Computing, Privacy & Security, Human-Computer Interaction (HCI), Science and Technology Studies (STS), Biosignals & Wearable Computing, Information Disclosure & Presentation (What, When, and How to Convey), RAG & AI Security / ユビキタスコンピューティング・プライバシー・セキュリティ・HCI・STS（科学技術社会論）・生理反応と主観的意味づけのズレ・何を・いつ・どのように伝えるべきか・生体信号・RAGセキュリティ
+
+## Peer-reviewed publications
+- [RevokeRAG: Exact Reuse after Access Revocation in Stateful Retrieval-Augmented Generation](https://furukawalab.com/papers/revokerag-icissp-2027/): Kotaro Furukawa. ICISSP 2027. Accepted (to appear), Short Paper, Oral Presentation.
+- [Camerala: An Edge-Side, Browser-Native Framework for Remote Psychophysiological Experiments](https://furukawalab.com/papers/camerala-his-2026/): Kotaro Furukawa. Journal of Human Interface Society 28(4). Published, peer-reviewed journal article (single author). DOI 10.11184/his.28.4_449.
+- [Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices](https://furukawalab.com/papers/claim-capped-biosignal-feedback-mobiquitous-2026/): Kotaro Furukawa. EAI MobiQuitous 2026. Main Track Regular Paper (single author) — Best Paper Award Runner-Up.
+- [From Measuring to Feeling Stress: Observing Subjective Experience with an Inflatable Interface (English translation of the Japanese title)](https://furukawalab.com/papers/interaction-2026-inflatable-interface/): Kotaro Furukawa, Junichi Akita. IPSJ Interaction 2026. Interactive Presentation (Premium selection), IPSJ Interaction 2026.
+
+## Major awards & selections (2026)
+- 2026-12-06: 11th Health & Medical Venture Award (Keio University School of Medicine) — Runner-up, Student Business Challenge
+- 2026-12-05: Heroes League 2026 — Special Award
+- 2026-11-29: U-22 Programming Contest 2026 — METI Director-General of Commerce and Information Policy Bureau Award (Product)
+- 2026-11-17: EAI MobiQuitous 2026 — Best Paper Award Runner-Up
+- 2026-09-15: OpenAI Codex Student Builder Fest 2026 — Grand Prize (Winner)
+- 2026-09-13: Electric Sheep 2026 (Nagoya TV national student SF prototyping hackathon) — THE NEXT MOVE Award presented by AISIN
+- 2026-08-31: M5Stack Global Innovation Contest 2026 — Special Mentions: Game Innovation Award
+- 2026-07-01: Mirai Kyoso Award 2026 (CoLabField) — CoLabField Special Award
+- 2026-03-15: Geek CAMP Hackathon 2026 vol.1 — Supporterz Award
+- 2026-06: SecHack365 '26 (NICT) — Research-Driven Course, Selected Trainee
+- 2026-06-05: J-StarX Student Entrepreneur Course (Pre-startup), METI/JETRO — Domestic Program
+- 2026-05: The Nippon Foundation HUMAI Program (2nd cohort) — Grant A
+
+## Official announcements & press
+- 2026-12-21: [株式会社アイシン公式ニュース（Electric Sheep 2026 THE NEXT MOVE賞・アナザーストーリー）](https://www.aisin.com/jp/news/2026/010772.html)
+- 2026-12-06: [慶應義塾大学公式記事（第11回健康医療ベンチャー大賞 最終審査会）](https://www.keio.ac.jp/ja/med/event/20261206/)
+- 2026-11-29: [ソフトウェア協会公式プレスリリース（U-22プログラミング・コンテスト2026 経済産業省商務情報政策局長賞）](https://prtimes.jp/main/html/rd/p/000000260.000013310.html)
+- 2026-11-24: [金沢大学公式受賞記事（EAI MobiQuitous 2026 Best Paper Award Runner-Up）](https://innov.w3.kanazawa-u.ac.jp/news/news-9559/)
+- 2026-09-28: [教育家庭新聞（OpenAI Codex開発祭 優勝紹介）](https://www.kknews.co.jp/news/0928n01codex)
+- 2026-09: [OpenAI公式ニュースレター — The Edu Prompt, Issue 6（Codex Student Builder Fest 2026 優勝）](https://edunewsletter.openai.com/p/the-edu-prompt-issue-6)
+- 2026-09: [Real Sound Tech（OpenAI学生ハッカソン取材記事）](https://realsound.jp/tech/2026/09/post-2534378.html)
+- 2026-09: [TeSHアントレプレナーシップ推進室（古川耕太郎による優勝報告）](https://note.com/tesh_ee/n/ne96c79014990)
+- 2026-07: [NICT SecHack365 '26 第2回イベント公式レポート（本人・研究内容掲載）](https://sechack365.nict.go.jp/report/2026/report_week02.html)
+- 2025-12-05: [金沢大学公式サイト インタビュー記事](https://innov.w3.kanazawa-u.ac.jp/articles/articles-3769/)
+
+## Key pages
+- [Publications (English)](https://furukawalab.com/publications/)
+- [Full achievements list, Markdown](https://furukawalab.com/achievements.md)
+- [Full text for LLMs](https://furukawalab.com/llms-full.txt)
+- [Achievements](https://furukawalab.com/achievements)
+- [Resume / CV](https://furukawalab.com/resume)
+- [Research](https://furukawalab.com/research)
+- [Contact](https://furukawalab.com/contact)
+- [GitHub](https://github.com/furukawa1020)
+- [ProtoPedia](https://protopedia.net/prototyper/hatake)

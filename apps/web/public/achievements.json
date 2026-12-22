@@ -1,33 +1,135 @@
 {
-    "sections": [
+    "as_of": "2026-12-23",
+    "summary": [
         {
-            "name": "学外発表",
-            "items": [
-                {
-                    "year": "2025",
-                    "title": "第15回日本ジオパーク全国大会（十勝岳大会）",
-                    "detail": "ポスター発表「白山手取川ジオパーク資源を活用した観光商品開発の試み」（2025.9）",
-                    "date": "2025-09",
-                    "url": "https://txsc.w3.kanazawa-u.ac.jp/news/362/"
-                }
-            ]
+            "label": "査読付き単著論文",
+            "value": "3本",
+            "note": "国際会議2本・論文誌1本"
         },
         {
-            "name": "学会・採択",
+            "label": "主要受賞（2026）",
+            "value": "8件",
+            "note": "学術・技術開発・事業化"
+        },
+        {
+            "label": "選抜型育成プログラム",
+            "value": "3件",
+            "note": "SecHack365・HUMAI・J-StarX"
+        },
+        {
+            "label": "国内学会プレミアム採択",
+            "value": "1件",
+            "note": "インタラクション2026"
+        }
+    ],
+    "sections": [
+        {
+            "name": "論文・学会発表（Publications）",
             "items": [
                 {
-                    "year": "2026",
-                    "title": "EAI MobiQuitous 2026 — 査読付き Regular Paper 採択（単著）",
-                    "detail": "Kotaro Furukawa, \"Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices.\" 23rd EAI International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services, 2026.",
-                    "detail_secondary": "カメラレディ完了・DOI取得待ち（出版予定）",
-                    "url": "https://mobiquitous.eai-conferences.org/2026/",
-                    "url_paper": "https://confyplus.eai.eu/app#manage-paper/id/367209/cid/53753/tid/5314"
+                    "year": "2026.12",
+                    "date": "2026-12-21",
+                    "title": "RevokeRAG: Exact Reuse after Access Revocation in Stateful Retrieval-Augmented Generation",
+                    "title_en": null,
+                    "award": "ICISSP 2027",
+                    "detail": "Kotaro Furukawa. \"RevokeRAG: Exact Reuse after Access Revocation in Stateful Retrieval-Augmented Generation\". 13th International Conference on Information Systems Security and Privacy (ICISSP 2027).",
+                    "bullets": [
+                        "査読付き国際会議論文・単著採択（Short Paper／口頭発表）",
+                        "アクセス権限の撤回後における、状態保持型RAG（Retrieval-Augmented Generation）の厳密な再利用手法を提案。Short Paper（8ページ）・口頭発表（質疑込み20分）。開催日：2027年2月22〜24日。正式採択済み、論文の個別公開ページは公開後に追加。"
+                    ],
+                    "links": [
+                        {
+                            "label": "論文ページ（本サイト / English）",
+                            "url": "https://furukawalab.com/papers/revokerag-icissp-2027/"
+                        },
+                        {
+                            "label": "ICISSP 2027 official site",
+                            "url": "https://icissp.scitevents.org/?y=2027"
+                        },
+                        {
+                            "label": "Call for papers / dates",
+                            "url": "https://icissp.scitevents.org/CallForPapers.aspx?y=2027"
+                        }
+                    ],
+                    "url": "https://furukawalab.com/papers/revokerag-icissp-2027/"
                 },
                 {
-                    "year": "2026",
-                    "title": "インタラクション2026",
-                    "detail": "インタラクティブ発表（プレミアム）採択：「ストレスを〈測る〉から〈感じる〉へ― 膨張型インターフェースによる主観的体験の観察法」",
-                    "url": "https://www.interaction-ipsj.org/2026/"
+                    "year": "2026.11",
+                    "date": "2026-11-25",
+                    "title": "Camerala: An Edge-Side, Browser-Native Framework for Remote Psychophysiological Experiments",
+                    "title_en": null,
+                    "award": "Journal of Human Interface Society 28(4)",
+                    "detail": "Kotaro Furukawa. \"Camerala: An Edge-Side, Browser-Native Framework for Remote Psychophysiological Experiments\". Journal of the Human Interface Society (Transactions of Human Interface Society), Vol. 28, No. 4, pp. 449-458, 2026.",
+                    "bullets": [
+                        "査読付き原著論文・単著掲載",
+                        "顔の生映像を外部送信・保存することなく、行動課題と顔画像由来のデータを同期して取得できる、ブラウザネイティブな遠隔心理生理実験基盤「Camerala」を提案。実験室と自宅で計10セッション・600試行の探索的評価を実施。",
+                        "DOI：10.11184/his.28.4_449"
+                    ],
+                    "links": [
+                        {
+                            "label": "論文ページ（本サイト / English）",
+                            "url": "https://furukawalab.com/papers/camerala-his-2026/"
+                        },
+                        {
+                            "label": "DOI: 10.11184/his.28.4_449",
+                            "url": "https://doi.org/10.11184/his.28.4_449"
+                        },
+                        {
+                            "label": "J-STAGE",
+                            "url": "https://www.jstage.jst.go.jp/browse/his/list/-char/ja"
+                        }
+                    ],
+                    "url": "https://furukawalab.com/papers/camerala-his-2026/"
+                },
+                {
+                    "year": "2026.11",
+                    "date": "2026-11-17",
+                    "title": "Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices",
+                    "title_en": null,
+                    "award": "EAI MobiQuitous 2026",
+                    "detail": "Kotaro Furukawa. \"Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices\". 23rd EAI International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (EAI MobiQuitous 2026), Beppu, Oita, Japan.",
+                    "bullets": [
+                        "査読付き国際会議 Main Track Regular Paper（単著）— Best Paper Award Runner-Up（準最優秀論文賞）",
+                        "ウェアラブルデバイスから取得した生体信号について、心理状態を安易に断定せず、プライバシーに配慮して本人に情報を提示する手法を提案・評価。採択論文からBest Paper候補4本が選出され、最優秀論文賞1本・準最優秀論文賞1本が表彰。学生に限定されない会議全体の論文賞において唯一の準最優秀論文賞を受賞。"
+                    ],
+                    "links": [
+                        {
+                            "label": "論文ページ（本サイト / English）",
+                            "url": "https://furukawalab.com/papers/claim-capped-biosignal-feedback-mobiquitous-2026/"
+                        },
+                        {
+                            "label": "Kanazawa University news (award, 2026-11-24)",
+                            "url": "https://innov.w3.kanazawa-u.ac.jp/news/news-9559/"
+                        },
+                        {
+                            "label": "EAI MobiQuitous 2026 official site",
+                            "url": "https://mobiquitous.eai-conferences.org/2026/"
+                        }
+                    ],
+                    "url": "https://furukawalab.com/papers/claim-capped-biosignal-feedback-mobiquitous-2026/"
+                },
+                {
+                    "year": "2026.02",
+                    "date": "2026-02",
+                    "title": "ストレスを“測る”から“感じる”へ：膨張型インターフェースによる主観的体験の観察法",
+                    "title_en": "From Measuring to Feeling Stress: Observing Subjective Experience with an Inflatable Interface (English translation of the Japanese title)",
+                    "award": "IPSJ Interaction 2026",
+                    "detail": "Kotaro Furukawa, Junichi Akita. \"ストレスを“測る”から“感じる”へ：膨張型インターフェースによる主観的体験の観察法\". Proceedings of IPSJ Interaction 2026, pp. 271-273 (paper ID 1B33).",
+                    "bullets": [
+                        "インタラクティブ発表 プレミアム採択",
+                        "膨張型フグインターフェースを用いた、生体反応に対する主観的な意味づけの観察手法を提案。"
+                    ],
+                    "links": [
+                        {
+                            "label": "論文ページ（本サイト / English）",
+                            "url": "https://furukawalab.com/papers/interaction-2026-inflatable-interface/"
+                        },
+                        {
+                            "label": "公式論文ページ・PDF",
+                            "url": "https://www.interaction-ipsj.org/proceedings/2026/data/bib/1B33.html"
+                        }
+                    ],
+                    "url": "https://furukawalab.com/papers/interaction-2026-inflatable-interface/"
                 }
             ]
         },
@@ -46,49 +148,236 @@
             ],
             "items": [
                 {
+                    "year": "2026.12",
+                    "date": "2026-12-06",
+                    "title": "第11回健康医療ベンチャー大賞",
+                    "award": "学生ビジネスチャレンジ部門 準優勝",
+                    "title_en": "11th Health & Medical Venture Award (Keio University School of Medicine) — Runner-up, Student Business Challenge",
+                    "detail": "慶應義塾大学医学部主催のヘルスケア領域のビジネスコンテスト。生体情報を活用したプライバシー配慮型の意思伝達基盤を提案し、書類審査・予選を経て最終審査に進出。麻布台ヒルズで開催された最終審査会にて準優勝。",
+                    "bullets": [
+                        "提案：「プレゼンティーズムの早期気づきを支援する意思伝達基盤」",
+                        "プロジェクト：Adaptive Menfugu",
+                        "主催：慶應義塾大学医学部"
+                    ],
+                    "links": [
+                        {
+                            "label": "学生部門2次予選・最終審査進出者発表",
+                            "url": "https://www.keio-antre.com/post/league-final-20261024"
+                        },
+                        {
+                            "label": "慶應義塾大学公式記事",
+                            "url": "https://www.keio.ac.jp/ja/med/event/20261206/"
+                        },
+                        {
+                            "label": "最終審査会詳細",
+                            "url": "https://www.keio-antre.com/post/saisyuu2026"
+                        }
+                    ]
+                },
+                {
+                    "year": "2026.12",
+                    "date": "2026-12-05",
+                    "title": "ヒーローズ・リーグ2026",
+                    "award": "特別賞 by ヒーローズ・リーグ運営",
+                    "title_en": "Heroes League 2026 — Special Award",
+                    "detail": "Rustを用いてコンテナアプリケーションをゼロから実装するプロジェクト「Rustker」で特別賞を受賞。既存技術の内部構造を理解するための自作・再実装に挑戦。",
+                    "bullets": [
+                        "受賞作品：Rustker（ラスッカー）Rust製の軽くて速いコンテナアプリをゼロから作ってみた!（失敗）",
+                        "主催：一般社団法人MA"
+                    ],
+                    "links": [
+                        {
+                            "label": "公式授賞式・受賞作品一覧",
+                            "url": "https://mashupawards.connpass.com/event/401938/"
+                        },
+                        {
+                            "label": "ヒーローズ・リーグ公式作品一覧",
+                            "url": "https://protopedia.net/event/hl2026"
+                        }
+                    ]
+                },
+                {
+                    "year": "2026.11",
+                    "date": "2026-11-29",
+                    "title": "U-22プログラミング・コンテスト2026",
+                    "award": "経済産業省商務情報政策局長賞（プロダクト）",
+                    "title_en": "U-22 Programming Contest 2026 — METI Director-General of Commerce and Information Policy Bureau Award (Product)",
+                    "detail": "チーム「Poietra」で参加。数式や図形のアニメーションをブラウザ上で制作できるAIネイティブなモーショングラフィックス制作環境を開発。最終審査16作品に選出され、経済産業省商務情報政策局長賞を受賞。",
+                    "bullets": [
+                        "受賞作品：Poietra",
+                        "応募ジャンル：学習＆教育",
+                        "副賞：5万円（チーム）"
+                    ],
+                    "links": [
+                        {
+                            "label": "公式最終審査結果・作品詳細",
+                            "url": "https://u22procon.com/result/"
+                        },
+                        {
+                            "label": "ソフトウェア協会公式プレスリリース",
+                            "url": "https://prtimes.jp/main/html/rd/p/000000260.000013310.html"
+                        },
+                        {
+                            "label": "最終審査進出作品発表",
+                            "url": "https://prtimes.jp/main/html/rd/p/000000259.000013310.html"
+                        }
+                    ]
+                },
+                {
+                    "year": "2026.11",
+                    "date": "2026-11-17",
+                    "title": "EAI MobiQuitous 2026",
+                    "award": "Best Paper Award Runner-Up（準最優秀論文賞）",
+                    "title_en": "EAI MobiQuitous 2026 — Best Paper Award Runner-Up",
+                    "detail": "モバイル・ウェアラブル・ユビキタスコンピューティング分野の査読付き国際会議にMain Track Regular Paperとして単著論文を発表。採択論文からBest Paper候補4本が選出され、最優秀論文賞1本、準最優秀論文賞1本が表彰。学生に限定されない会議全体の論文賞において、唯一の準最優秀論文賞を受賞。",
+                    "bullets": [
+                        "論文：Claim-Capped Biosignal Feedback for Privacy-Calibrated Self-Observation on Mobile and Wearable Devices",
+                        "著者：Kotaro Furukawa（単著）",
+                        "開催地：大分県別府市"
+                    ],
+                    "links": [
+                        {
+                            "label": "論文ページ（本サイト）",
+                            "url": "https://furukawalab.com/papers/claim-capped-biosignal-feedback-mobiquitous-2026/"
+                        },
+                        {
+                            "label": "金沢大学公式受賞記事（11月24日公開）",
+                            "url": "https://innov.w3.kanazawa-u.ac.jp/news/news-9559/"
+                        },
+                        {
+                            "label": "国際会議公式サイト",
+                            "url": "https://mobiquitous.eai-conferences.org/2026/"
+                        }
+                    ],
+                    "detail_secondary": "大学公式記事には表彰状、受賞時の写真、研究内容、受賞の選考過程まで掲載。"
+                },
+                {
                     "year": "2026.09",
+                    "date": "2026-09-15",
                     "title": "OpenAI Codex Student Builder Fest 2026",
-                    "detail": "優勝。チーム Poietra で参加。応募264チームから24チームに選抜され、上位4チームによる最終プレゼンを経て優勝。Codexを活用したIssue実装を担当。",
-                    "detail_secondary": "優勝特典として OpenAI DevDay [2026] San Francisco に招待。上位4チームへのChatGPT Pro 12か月分。",
-                    "url": "https://codex-student-hack-fes.openai.chatgpt.site/?utm_source=chatgpt.com"
+                    "award": "優勝 / Grand Prize",
+                    "title_en": "OpenAI Codex Student Builder Fest 2026 — Grand Prize (Winner)",
+                    "detail": "OpenAI主催「大学生向け 夏の Codex 開発祭 2026」にチーム「Poietra」で参加。全国250以上の応募チームから選抜され、上位4チームによる最終プレゼンテーションを経て優勝。自然言語による制作指示と、人間による直接編集・共同編集を組み合わせたAI動画制作Web SaaSを開発。Codexを活用したIssue対応、機能実装、処理速度の改善を担当。",
+                    "detail_secondary": "優勝特典：米国サンフランシスコで開催されるOpenAI DevDay [2026]への招待（往復航空券・宿泊費・イベントチケット）およびChatGPT Pro 12か月分。OpenAIの英語版公式ニュースレターにも優勝チームとして掲載。",
+                    "image": "/images/awards/openai-codex-2026.jpg",
+                    "links": [
+                        {
+                            "label": "OpenAI公式ニュースレター — The Edu Prompt, Issue 6",
+                            "url": "https://edunewsletter.openai.com/p/the-edu-prompt-issue-6"
+                        },
+                        {
+                            "label": "OpenAIイベント公式サイト",
+                            "url": "https://codex-student-hack-fes.openai.chatgpt.site/"
+                        },
+                        {
+                            "label": "Real Sound Tech — 取材記事",
+                            "url": "https://realsound.jp/tech/2026/09/post-2534378.html"
+                        },
+                        {
+                            "label": "教育家庭新聞 — 優勝紹介記事",
+                            "url": "https://www.kknews.co.jp/news/0928n01codex"
+                        },
+                        {
+                            "label": "TeSH — 古川耕太郎による優勝報告",
+                            "url": "https://note.com/tesh_ee/n/ne96c79014990"
+                        }
+                    ]
                 },
                 {
                     "year": "2026.09",
+                    "date": "2026-09-13",
                     "title": "全国学生対抗SFプロトタイピング ハッカソン Electric Sheep 2026",
-                    "detail": "THE NEXT MOVE賞 (Presented by 株式会社アイシン)。ハードウェア／駆動部の設計・実装を担当。株式会社アイシン提供の「THE NEXT MOVE賞」をチームで受賞。",
-                    "detail_secondary": "副賞としてギフト券10万円分、アイシン試験場特別見学会・共創ディスカッション、スーパー耐久シリーズ第7戦＠富士スピードウェイのペアチケット等を獲得。",
-                    "url": "https://www.nagoyatv.com/hackathon-electricsheep/?utm_source=chatgpt.com"
+                    "award": "THE NEXT MOVE賞 — Presented by 株式会社アイシン",
+                    "title_en": "Electric Sheep 2026 (Nagoya TV national student SF prototyping hackathon) — THE NEXT MOVE Award presented by AISIN",
+                    "detail": "メ～テレ（名古屋テレビ放送）主催の全国学生対抗ハッカソン。全国から選抜された50名の学生が参加し、チーム「100バス」の一員として受賞。「100歳になった自分を幸せにするプロダクト」をテーマに、ハードウェアおよび駆動部の設計・実装を担当。",
+                    "detail_secondary": "副賞：ギフト券10万円分、アイシン試験場特別見学会、チームアイシンとの共創ディスカッション、スーパー耐久シリーズ第7戦＠富士スピードウェイのペアチケット等。2026年11月23日にメ～テレで特別番組が放送、12月21日にアイシン協賛のアナザーストーリーも公開。",
+                    "image": "/images/awards/electric-sheep-2026.jpg",
+                    "links": [
+                        {
+                            "label": "メ～テレ公式サイト — 審査結果・受賞チーム一覧",
+                            "url": "https://www.nagoyatv.com/hackathon-electricsheep/"
+                        },
+                        {
+                            "label": "株式会社アイシン公式ニュース（2026年12月21日）",
+                            "url": "https://www.aisin.com/jp/news/2026/010772.html"
+                        }
+                    ]
                 },
                 {
-                    "year": "2026",
+                    "year": "2026.08",
+                    "date": "2026-08-31",
                     "title": "M5Stack Global Innovation Contest 2026",
-                    "detail": "Special Mentions - Game Innovation Award：「M5flick Punch A Giant Cushion To Type Japanese」",
-                    "detail_secondary": "公式結果: https://m5stack.com/global-innovation-contest-2026/results",
-                    "url": "https://www.hackster.io/fkotaro0530/m5flick-punch-a-giant-cushion-to-type-japanese-645afa"
+                    "award": "Special Mentions – Game Innovation Award",
+                    "title_en": "M5Stack Global Innovation Contest 2026 — Special Mentions: Game Innovation Award",
+                    "detail": "巨大なクッションをパンチすることで日本語をフリック入力できるインターフェース「M5Flick」を個人開発。M5UnitV2による画像認識でグローブの位置や動作方向を文字入力へ変換し、スマートフォンのフリック入力を全身的な身体インタラクションへ拡張。",
+                    "bullets": [
+                        "受賞作品：M5Flick: Punch a Giant Cushion to Type Japanese!!!",
+                        "副賞：50米ドル分のM5Stackギフトカード、限定ゴールドカラー端末"
+                    ],
+                    "image": "/images/awards/award-m5flick.png",
+                    "links": [
+                        {
+                            "label": "M5Stack公式審査結果",
+                            "url": "https://www.m5stack.com/global-innovation-contest-2026/results"
+                        },
+                        {
+                            "label": "Hackster.io — 作品詳細・技術解説",
+                            "url": "https://www.hackster.io/fkotaro0530/m5flick-punch-a-giant-cushion-to-type-japanese-645afa"
+                        },
+                        {
+                            "label": "M5Stack公式コンテスト概要",
+                            "url": "https://m5stack.com/global-innovation-contest-2026"
+                        }
+                    ]
                 },
                 {
-                    "year": "2026",
+                    "year": "2026.07",
+                    "date": "2026-07-01",
                     "title": "みらい共創Award2026（CoLabField主催）",
-                    "detail": "CoLabField特別賞「めんふぐ 〜ストレスを〈測る〉から〈感じる〉へ〜」",
-                    "url": "https://colabfield.org/post-20260701/"
+                    "award": "CoLabField特別賞",
+                    "title_en": "Mirai Kyoso Award 2026 (CoLabField) — CoLabField Special Award",
+                    "detail": "市民参加型研究プロジェクトを支援するCoLabField主催のアワードにて特別賞を受賞。生体信号に応じて膨らむフグ型インターフェースを用いて、心身の普段とは異なる変化に気づくための技術を研究開発。",
+                    "bullets": [
+                        "受賞プロジェクト：ふぐ研究員募集！「休む合図」のふくらみ技術を開発せよ！",
+                        "開発作品：Adaptive Menfugu",
+                        "7月18日の受賞者発表会にて研究内容を紹介"
+                    ],
+                    "links": [
+                        {
+                            "label": "CoLabField公式受賞者発表（7月1日）",
+                            "url": "https://colabfield.org/post-20260701/"
+                        },
+                        {
+                            "label": "受賞者発表会 開催報告（7月22日）",
+                            "url": "https://colabfield.org/post-20260722-2/"
+                        }
+                    ]
                 },
                 {
-                    "year": "2026",
-                    "title": "SecHack365'26 研究駆動コース",
-                    "detail": "採択",
-                    "url": "https://sechack365.nict.go.jp/"
-                },
-                {
-                    "year": "2026",
-                    "title": "日本財団HUMAIプログラム 第二期",
-                    "detail": "奨励金A 採択",
-                    "url": "https://zen.ac.jp/humai"
-                },
-                {
-                    "year": "2026",
+                    "year": "2026.03",
+                    "date": "2026-03-15",
                     "title": "技育CAMPハッカソン2026 vol.1 第2部",
-                    "detail": "サポーターズ賞：「脈アリ！？脈ナシ！？教えて！AI君！」",
-                    "url": "https://geek.supporterz.jp/"
+                    "award": "サポーターズ賞",
+                    "title_en": "Geek CAMP Hackathon 2026 vol.1 — Supporterz Award",
+                    "detail": "完全ローカルで動作する恋愛推論AIアプリを個人開発。社会的シグナルの特徴抽出、確率推論、シミュレーション、結果の可視化をローカル環境で実行。",
+                    "bullets": [
+                        "受賞作品：脈アリ！？脈ナシ！？教えて！AI君！〜完全ローカル恋愛推論AI！",
+                        "使用技術：Flutter、Python、VOICEVOX等"
+                    ],
+                    "links": [
+                        {
+                            "label": "ProtoPedia — 作品詳細",
+                            "url": "https://protopedia.net/prototype/8276"
+                        },
+                        {
+                            "label": "技育プロジェクト公式X",
+                            "url": "https://x.com/geek_pjt/status/2033104883830976985"
+                        },
+                        {
+                            "label": "プロダクトWebサイト",
+                            "url": "https://myakuarimyakunasiaikunn.pages.dev/"
+                        }
+                    ]
                 },
                 {
                     "year": "2025",
@@ -131,12 +420,82 @@
             ]
         },
         {
-            "name": "起業・チーム活動",
+            "name": "選抜プログラム・採択",
             "items": [
                 {
-                    "year": "2025",
-                    "title": "金沢大学の教員と共同で起業準備中（Bloomlandlabo）",
-                    "detail": "起業準備プロジェクトで、技術設計・実装・外部検証を主に担当"
+                    "year": "2026.06",
+                    "date": "2026-06",
+                    "title": "SecHack365 '26 研究駆動コース",
+                    "award": "採択 / Selected Trainee",
+                    "title_en": "SecHack365 '26 (NICT) — Research-Driven Course, Selected Trainee",
+                    "detail": "国立研究開発法人情報通信研究機構（NICT）が主催する1年間のセキュリティイノベーター育成プログラムに採択（2026年度参加者40名）。生体信号のプライバシー保護、開示制御、情報提示と意味づけの関係を研究。",
+                    "bullets": [
+                        "研究テーマ：Privacy-Calibrated Atypicality Encoder（PCAE）",
+                        "2026年度第2回集合イベントにおいて研究デモを実施"
+                    ],
+                    "links": [
+                        {
+                            "label": "SecHack365公式サイト",
+                            "url": "https://sechack365.nict.go.jp/"
+                        },
+                        {
+                            "label": "研究駆動コース概要",
+                            "url": "https://sechack365.nict.go.jp/course/"
+                        },
+                        {
+                            "label": "2026年度 第1回イベント公式レポート",
+                            "url": "https://sechack365.nict.go.jp/report/2026/report_week01.html"
+                        },
+                        {
+                            "label": "2026年度 第2回イベント公式レポート（本人・研究内容掲載）",
+                            "url": "https://sechack365.nict.go.jp/report/2026/report_week02.html"
+                        }
+                    ]
+                },
+                {
+                    "year": "2026.06",
+                    "date": "2026-06-05",
+                    "title": "J-StarX 学生起業家コース（起業前）",
+                    "award": "国内プログラム採択・参加",
+                    "title_en": "J-StarX Student Entrepreneur Course (Pre-startup), METI/JETRO — Domestic Program",
+                    "detail": "経済産業省の海外起業家育成事業「J-StarX」における、JETRO（日本貿易振興機構）の学生起業家コース（起業前）国内プログラムに採択（2026年6月5〜7日）。Adaptive Menfuguの事業化を見据え、シリコンバレーの起業家文化、デザイン思考、ビジネスモデル構築等を学ぶ。",
+                    "links": [
+                        {
+                            "label": "JETRO公式 — 学生起業家コース（起業前）",
+                            "url": "https://www.jetro.go.jp/services/j-starx/pre-startup.html"
+                        },
+                        {
+                            "label": "JETRO公式 — J-StarX事業概要",
+                            "url": "https://www.jetro.go.jp/services/j-starx.html"
+                        }
+                    ]
+                },
+                {
+                    "year": "2026.05",
+                    "date": "2026-05",
+                    "title": "日本財団HUMAIプログラム 第二期",
+                    "award": "奨励金A 採択",
+                    "title_en": "The Nippon Foundation HUMAI Program (2nd cohort) — Grant A",
+                    "detail": "AIを活用し、人文社会領域を中心とした分野横断的な学術活動を推進する「日本財団HUMAIプログラム」第二期に採択。HCI、認知科学、プライバシー・セキュリティにまたがる研究活動に取り組む。",
+                    "bullets": [
+                        "採択区分：奨励金A（AI活用奨励金として年間最大35万円相当）",
+                        "第二期募集人数：全区分計40名（奨励金Aは32名程度）",
+                        "第二期メンバー公式発表：2026年7月1日"
+                    ],
+                    "links": [
+                        {
+                            "label": "第二期メンバー公式発表",
+                            "url": "https://zen.ac.jp/humai/topics/ezf9coopdz1"
+                        },
+                        {
+                            "label": "第二期メンバー一覧（公式PDF）",
+                            "url": "https://img.zen-univ.jp/humai/humai_2nd_2026.pdf"
+                        },
+                        {
+                            "label": "日本財団ドワンゴ学園プレスリリース",
+                            "url": "https://prtimes.com/main/html/rd/p/000000055.000136051.html"
+                        }
+                    ]
                 }
             ]
         },
@@ -156,6 +515,26 @@
                     "detail": "製造業DXを推進する業務効率化ツール、現場データ連携システム、React / Next.js / TypeScriptを用いたWebフロントエンドおよびFastAPI / Railsによるバックエンド・AIシステム開発。",
                     "detail_secondary": "企画・ハードソフト連携・プロトタイピングから実装・デプロイまで一気通貫で受諾可能。",
                     "url": "https://furukawalab.com/contact"
+                }
+            ]
+        },
+        {
+            "name": "企業実務経験",
+            "items": [
+                {
+                    "year": "2024",
+                    "title": "大同工業（製造業DX・ソフトウェア開発実務・ハードウェア実務）",
+                    "detail": "製造業DXにおけるソフトウェア開発実務、標準化活動、実装・評価プロセス、TPS（トヨタ生産方式）に基づく業務改善・品質工学・現場改善（ハードウェア＆ソフトウェア実務）。"
+                }
+            ]
+        },
+        {
+            "name": "起業・チーム活動",
+            "items": [
+                {
+                    "year": "2025",
+                    "title": "金沢大学の教員と共同で起業準備中（Bloomlandlabo）",
+                    "detail": "起業準備プロジェクトで、技術設計・実装・外部検証を主に担当"
                 }
             ]
         },
@@ -192,24 +571,31 @@
             ]
         },
         {
-            "name": "大会実績（大学入学前）",
+            "name": "学外発表",
             "items": [
                 {
-                    "year": "2018-2023",
-                    "title": "ロボカップジュニア（サッカー・ライトウェイト）",
-                    "detail": "ジャパンオープン（全国）4年連続出場、最高11位・同順位8位 / 日本大会2021（オンライン）出場",
-                    "detail_secondary": "2018 郡上ノード優勝 / 2019 大垣オープン準優勝 / 2021・2023 郡上ノード3位 / 大垣オープンビギナーズ賞・ベストプレゼンテーション賞受賞",
-                    "image": "/images/robocup-main.jpg"
+                    "year": "2025",
+                    "title": "第15回日本ジオパーク全国大会（十勝岳大会）",
+                    "detail": "ポスター発表「白山手取川ジオパーク資源を活用した観光商品開発の試み」（2025.9）",
+                    "date": "2025-09",
+                    "url": "https://txsc.w3.kanazawa-u.ac.jp/news/362/"
                 }
             ]
         },
         {
-            "name": "企業実務経験",
+            "name": "公開・アウトプット量",
             "items": [
                 {
-                    "year": "2024",
-                    "title": "大同工業（製造業DX・ソフトウェア開発実務・ハードウェア実務）",
-                    "detail": "製造業DXにおけるソフトウェア開発実務、標準化活動、実装・評価プロセス、TPS（トヨタ生産方式）に基づく業務改善・品質工学・現場改善（ハードウェア＆ソフトウェア実務）。"
+                    "year": "2025-2026",
+                    "title": "GitHub",
+                    "detail": "240 OSSリポジトリ公開・10,000+contribute!!・25 Stars",
+                    "url": "https://github.com/furukawa1020"
+                },
+                {
+                    "year": "2025-2026",
+                    "title": "Protopedia",
+                    "detail": "50作品以上公開中！（100いいね以上）。今年はRTX5060で「金沢競馬予想AI」など3作品公開＋4作品制作中。",
+                    "url": "https://protopedia.net/user/hatake"
                 }
             ]
         },
@@ -235,19 +621,14 @@
             ]
         },
         {
-            "name": "公開・アウトプット量",
+            "name": "大会実績（大学入学前）",
             "items": [
                 {
-                    "year": "2025-2026",
-                    "title": "GitHub",
-                    "detail": "240 OSSリポジトリ公開・10,000+contribute!!・25 Stars",
-                    "url": "https://github.com/furukawa1020"
-                },
-                {
-                    "year": "2025-2026",
-                    "title": "Protopedia",
-                    "detail": "50作品以上公開中！（100いいね以上）。今年はRTX5060で「金沢競馬予想AI」など3作品公開＋4作品制作中。",
-                    "url": "https://protopedia.net/user/hatake"
+                    "year": "2018-2023",
+                    "title": "ロボカップジュニア（サッカー・ライトウェイト）",
+                    "detail": "ジャパンオープン（全国）4年連続出場、最高11位・同順位8位 / 日本大会2021（オンライン）出場",
+                    "detail_secondary": "2018 郡上ノード優勝 / 2019 大垣オープン準優勝 / 2021・2023 郡上ノード3位 / 大垣オープンビギナーズ賞・ベストプレゼンテーション賞受賞",
+                    "image": "/images/robocup-main.jpg"
                 }
             ]
         }

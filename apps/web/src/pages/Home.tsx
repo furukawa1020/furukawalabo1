@@ -1,28 +1,25 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Trophy, Code, Star, Activity, Award, BookOpen, Gamepad2 } from 'lucide-react';
+import { ArrowRight, Trophy, Code, Star, Award, BookOpen, Gamepad2 } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import { useEffect, useState } from 'react';
 import axios from 'axios';
 import api from '../api/client';
 import { useTranslation } from 'react-i18next';
 import { ResearchModal } from '../components/ResearchModal';
-import { Interaction2026Modal } from '../components/Interaction2026Modal';
 
 export const Home = () => {
     const { t } = useTranslation();
     const [showResearch, setShowResearch] = useState(false);
-    const [showInteraction, setShowInteraction] = useState(false);
 
     return (
         <>
             <SEO />
             {showResearch && <ResearchModal onClose={() => setShowResearch(false)} />}
-            {showInteraction && <Interaction2026Modal onClose={() => setShowInteraction(false)} />}
             {/* Hero Section */}
             <section className="relative h-screen flex items-center justify-center overflow-hidden">
                 <h1 className="sr-only">
                     古川耕太郎 (Kotaro Furukawa) - Portfolio.
-                    HATAKE / 金沢大学 / 未踏 / 技育博 / 感情コンピューティング / 生理反応 / インタラクション研究
+                    HATAKE / 金沢大学 / ユビキタスコンピューティング / プライバシー・セキュリティ / HCI / STS / EAI MobiQuitous 2026 準最優秀論文賞 / ICISSP 2027 / ヒューマンインタフェース学会論文誌 / OpenAI Codex 優勝 / U-22 経産省局長賞 / 健康医療ベンチャー大賞 準優勝
                 </h1>
                 <div className="absolute inset-0 bg-grid-slate-200/50 dark:bg-grid-slate-800/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))]" />
                 <div className="container mx-auto px-6 relative z-10 text-center">
@@ -58,16 +55,55 @@ export const Home = () => {
                             title={t('highlights.mobiquitous.title')}
                             desc={t('highlights.mobiquitous.desc')}
                             onReadMore={() => setShowResearch(true)}
-                            href="https://confyplus.eai.eu/app#manage-paper/id/367209/cid/53753/tid/5314"
-                            href2="https://mobiquitous.eai-conferences.org/2026/"
+                            href="/papers/claim-capped-biosignal-feedback-mobiquitous-2026/"
+                            hrefLabel="論文ページ (EN)"
+                            href2="https://innov.w3.kanazawa-u.ac.jp/news/news-9559/"
+                            href2Label="金沢大学公式記事"
                         />
                         <HighlightCard
-                            icon={<Award className="text-purple-400" />}
-                            title={t('highlights.interaction.title')}
-                            desc={t('highlights.interaction.desc')}
-                            onReadMore={() => setShowInteraction(true)}
-                            href="https://www.interaction-ipsj.org/2026/"
-                            hrefLabel="公式サイト"
+                            icon={<Trophy className="text-yellow-500" />}
+                            title={t('highlights.openai.title')}
+                            desc={t('highlights.openai.desc')}
+                            href="https://edunewsletter.openai.com/p/the-edu-prompt-issue-6"
+                            hrefLabel="OpenAI公式記事"
+                            href2="https://realsound.jp/tech/2026/09/post-2534378.html"
+                            href2Label="Real Sound Tech"
+                        />
+                        <HighlightCard
+                            icon={<Award className="text-blue-500" />}
+                            title={t('highlights.u22.title')}
+                            desc={t('highlights.u22.desc')}
+                            href="https://u22procon.com/result/"
+                            hrefLabel="公式結果"
+                            href2="https://prtimes.jp/main/html/rd/p/000000260.000013310.html"
+                            href2Label="プレスリリース"
+                        />
+                        <HighlightCard
+                            icon={<Trophy className="text-emerald-500" />}
+                            title={t('highlights.keio.title')}
+                            desc={t('highlights.keio.desc')}
+                            href="https://www.keio.ac.jp/ja/med/event/20261206/"
+                            hrefLabel="慶應公式記事"
+                            href2="https://www.keio-antre.com/post/saisyuu2026"
+                            href2Label="最終審査会詳細"
+                        />
+                        <HighlightCard
+                            icon={<BookOpen className="text-purple-400" />}
+                            title={t('highlights.his.title')}
+                            desc={t('highlights.his.desc')}
+                            href="/papers/camerala-his-2026/"
+                            hrefLabel="論文ページ (EN)"
+                            href2="https://doi.org/10.11184/his.28.4_449"
+                            href2Label="DOI (J-STAGE)"
+                        />
+                        <HighlightCard
+                            icon={<BookOpen className="text-indigo-400" />}
+                            title={t('highlights.icissp.title')}
+                            desc={t('highlights.icissp.desc')}
+                            href="/papers/revokerag-icissp-2027/"
+                            hrefLabel="論文ページ (EN)"
+                            href2="https://icissp.scitevents.org/?y=2027"
+                            href2Label="ICISSP 2027"
                         />
                         <HighlightCard
                             icon={<Gamepad2 className="text-orange-500" />}
@@ -82,21 +118,15 @@ export const Home = () => {
                             icon={<Trophy className="text-pink-500" />}
                             title={t('highlights.sechack.title')}
                             desc={t('highlights.sechack.desc')}
-                        />
-                        <HighlightCard
-                            icon={<Trophy className="text-yellow-500" />}
-                            title={t('highlights.gikihaku.title')}
-                            desc={t('highlights.gikihaku.desc')}
+                            href="https://sechack365.nict.go.jp/report/2026/report_week02.html"
+                            hrefLabel="NICT公式レポート"
                         />
                         <HighlightCard
                             icon={<Code className="text-purple-500" />}
                             title={t('highlights.github.title')}
                             desc={t('highlights.github.desc')}
-                        />
-                        <HighlightCard
-                            icon={<Activity className="text-green-500" />}
-                            title={t('highlights.prototypes.title')}
-                            desc={t('highlights.prototypes.desc')}
+                            href="https://github.com/furukawa1020"
+                            hrefLabel="GitHub"
                         />
                     </div>
                 </div>

@@ -31,7 +31,7 @@ export const SEO = ({
             <meta property="og:type" content={type} />
             <meta name="twitter:card" content="summary_large_image" />
             <meta name="twitter:creator" content="@HATAKE55555" />
-            <meta name="keywords" content="古川耕太郎, Kotaro Furukawa, hatake, furukawa, furukawa1020, ko1020, ポートフォリオ, アーカイブ, 作品集, 製造業DX, ソフトウェア開発実務, ハードウェアプロトタイプ, ソフトウェアプロトタイプ, 受託開発, 業務委託, プロトタイプ開発, フリーランス, エンジニア採用, 仕事受付中, ハードウェア開発, IoT, React, FastAPI, M5Stack, AI開発, OpenAI, Gemini" />
+            <meta name="keywords" content="古川耕太郎, Kotaro Furukawa, hatake, furukawa, furukawa1020, ko1020, 金沢大学, ユビキタスコンピューティング, Ubiquitous Computing, プライバシー, セキュリティ, Privacy, Security, HCI, STS, 科学技術社会論, 生理反応と主観的意味づけ, 何をいつどのように伝えるべきか, EAI MobiQuitous 2026, Best Paper Award Runner-Up, 準最優秀論文賞, Claim-Capped Biosignal Feedback, ICISSP 2027, RevokeRAG, ヒューマンインタフェース学会論文誌, Camerala, インタラクション2026, OpenAI Codex優勝, U-22プログラミング・コンテスト2026, 経済産業省商務情報政策局長賞, 健康医療ベンチャー大賞 準優勝, ヒーローズ・リーグ2026, Rustker, Electric Sheep, アイシン, M5Stack受賞, SecHack365, J-StarX, HUMAI, 製造業DX, プロトタイプ受託開発, 業務委託" />
 
             <script type="application/ld+json">
                 {JSON.stringify({
@@ -42,12 +42,40 @@ export const SEO = ({
                     "url": "https://furukawalab.com/",
                     "email": "f.kotaro.0530@gmail.com",
                     "jobTitle": "エンジニア / 研究者 / プロトタイパー",
+                    "affiliation": {
+                        "@type": "CollegeOrUniversity",
+                        "name": "Kanazawa University",
+                        "alternateName": "金沢大学"
+                    },
                     "description": siteDesc,
-                    "knowsAbout": ["製造業DX", "ソフトウェア開発実務", "ハードウェアプロトタイプ受託開発", "ソフトウェアプロトタイプ受託開発", "React", "TypeScript", "FastAPI", "Ruby on Rails", "M5Stack", "IoT", "HCI", "生体信号処理", "AI開発", "プロトタイプ開発", "受託開発", "ハッカソン"],
+                    "knowsAbout": [
+                        "ユビキタスコンピューティング", "Ubiquitous Computing",
+                        "プライバシー・セキュリティ", "Privacy & Security",
+                        "HCI", "Human-Computer Interaction",
+                        "STS", "科学技術社会論", "Science and Technology Studies",
+                        "生理反応と主観的意味づけ", "情報提示・開示制御（何を・いつ・どのように伝えるべきか）",
+                        "生体信号処理", "RAGセキュリティ", "アクセス権限撤回",
+                        "製造業DX", "ソフトウェア開発実務", "ハードウェアプロトタイプ受託開発", "ソフトウェアプロトタイプ受託開発",
+                        "React", "TypeScript", "FastAPI", "Ruby on Rails", "Rust", "M5Stack", "IoT", "AI開発"
+                    ],
+                    "award": [
+                        "EAI MobiQuitous 2026 Best Paper Award Runner-Up（準最優秀論文賞）",
+                        "ICISSP 2027 Single-Author Paper Accepted (RevokeRAG)",
+                        "Journal of the Human Interface Society Vol.28 No.4 Single-Author Paper (Camerala)",
+                        "OpenAI Codex Student Builder Fest 2026 Grand Prize (Winner)",
+                        "U-22 Programming Contest 2026 METI Director-General Award (Poietra)",
+                        "11th Health & Medical Venture Award Runner-Up (Keio Univ. School of Medicine)",
+                        "Heroes League 2026 Special Award (Rustker)",
+                        "Electric Sheep 2026 THE NEXT MOVE Award (AISIN)",
+                        "M5Stack Global Innovation Contest 2026 Game Innovation Award (M5Flick)",
+                        "SecHack365 '26 Research-Driven Course Selected Trainee (NICT)",
+                        "The Nippon Foundation HUMAI Program 2nd Cohort Grant A",
+                        "J-StarX Student Entrepreneur Course (METI/JETRO)"
+                    ],
                     "hasOccupation": {
                         "@type": "Occupation",
-                        "name": "フリーランスエンジニア / 研究者",
-                        "description": "製造業DXでのソフトウェア開発実務、ハードウェアおよびソフトウェア両面でのプロトタイプ受託開発・業務委託・AI開発を受け付けています。"
+                        "name": "エンジニア / 研究者 / プロトタイプ受託開発",
+                        "description": "ユビキタスコンピューティング・プライバシー・セキュリティ・HCI・STS研究、製造業DXでのソフトウェア開発実務、ハードウェアおよびソフトウェア両面でのプロトタイプ受託開発・業務委託を受け付けています。"
                     },
                     "sameAs": [
                         "https://twitter.com/HATAKE55555",
