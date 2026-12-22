@@ -137,21 +137,6 @@ export const Achievements = () => {
                     </div>
                 </div>
 
-                {data.summary && data.summary.length > 0 && (
-                    <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 mb-14">
-                        {data.summary.map((s, idx) => (
-                            <div
-                                key={idx}
-                                className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-5 text-center shadow-sm"
-                            >
-                                <p className="text-xs font-medium text-neutral-500 dark:text-neutral-400">{s.label}</p>
-                                <p className="text-3xl font-black mt-1 text-neutral-900 dark:text-white">{s.value}</p>
-                                <p className="text-[11px] text-neutral-500 mt-1">{s.note}</p>
-                            </div>
-                        ))}
-                    </div>
-                )}
-
                 <div className="max-w-4xl mx-auto space-y-16">
                     {data.sections.map((section, idx) => (
                         <div key={idx} className="relative pl-8 md:pl-0">
@@ -288,6 +273,26 @@ export const Achievements = () => {
                         </div>
                     ))}
                 </div>
+
+                {data.summary && data.summary.length > 0 && (
+                    <div className="max-w-4xl mx-auto mt-20 pt-10 border-t border-neutral-200 dark:border-neutral-800">
+                        <h2 className="text-lg font-bold text-neutral-500 dark:text-neutral-400 mb-6 text-center">
+                            累計実績サマリー（全期間）
+                        </h2>
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            {data.summary.map((s, idx) => (
+                                <div
+                                    key={idx}
+                                    className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-5 text-center shadow-sm"
+                                >
+                                    <p className="text-xs font-medium text-neutral-500 dark:text-neutral-400">{s.label}</p>
+                                    <p className="text-3xl font-black mt-1 text-neutral-900 dark:text-white">{s.value}</p>
+                                    <p className="text-[11px] text-neutral-500 mt-1">{s.note}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                )}
             </div>
         </>
     );

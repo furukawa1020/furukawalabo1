@@ -358,10 +358,10 @@ PROGRAMS = [
 ]
 
 SUMMARY = [
-    {"label": "査読付き単著論文", "value": "3本", "note": "国際会議2本・論文誌1本"},
-    {"label": "主要受賞（2026）", "value": "8件", "note": "学術・技術開発・事業化"},
-    {"label": "選抜型育成プログラム", "value": "3件", "note": "SecHack365・HUMAI・J-StarX"},
-    {"label": "国内学会プレミアム採択", "value": "1件", "note": "インタラクション2026"},
+    {"label": "論文・学会発表（累計）", "value": "5件", "note": "査読付き単著3本・国内プレミアム1件・全国大会1件"},
+    {"label": "受賞歴（累計）", "value": "15件+", "note": "2025–2026大学以降15件＋ロボカップ全国4年連続等"},
+    {"label": "選抜プログラム・採択", "value": "3件", "note": "SecHack365・HUMAI・J-StarX"},
+    {"label": "OSS / プロトタイプ公開", "value": "290+", "note": "GitHub 240+リポジトリ・ProtoPedia 50+作品"},
 ]
 
 
@@ -456,7 +456,7 @@ def build_markdown(sections):
         "## 研究分野・キーワード（Research Fields & Keywords）",
     ]
     parts += [f"- {f}" for f in RESEARCH_FIELDS_JA]
-    parts += ["", "## 2026年 主要実績サマリー"]
+    parts += ["", "## 累計実績サマリー（全期間）"]
     parts += [f"- {s['label']}：{s['value']}（{s['note']}）" for s in SUMMARY]
     parts += ["", "## Peer-reviewed Publications (English)", papers_en_md(), ""]
     parts += ["## 公式発表・大学広報・メディア掲載（Press & Articles）"]

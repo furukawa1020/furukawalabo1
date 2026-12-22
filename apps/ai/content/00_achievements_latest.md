@@ -13,11 +13,11 @@
 - 情報提示・開示制御（何を・いつ・どのように伝えるべきか / Disclosure Control & Claim-Capped Feedback）
 - AIセキュリティ・RAG（Retrieval-Augmented Generation / Access Revocation）
 
-## 2026年 主要実績サマリー
-- 査読付き単著論文：3本（国際会議2本・論文誌1本）
-- 主要受賞（2026）：8件（学術・技術開発・事業化）
-- 選抜型育成プログラム：3件（SecHack365・HUMAI・J-StarX）
-- 国内学会プレミアム採択：1件（インタラクション2026）
+## 累計実績サマリー（全期間）
+- 論文・学会発表（累計）：5件（査読付き単著3本・国内プレミアム1件・全国大会1件）
+- 受賞歴（累計）：15件+（2025–2026大学以降15件＋ロボカップ全国4年連続等）
+- 選抜プログラム・採択：3件（SecHack365・HUMAI・J-StarX）
+- OSS / プロトタイプ公開：290+（GitHub 240+リポジトリ・ProtoPedia 50+作品）
 
 ## Peer-reviewed Publications (English)
 - Kotaro Furukawa. "RevokeRAG: Exact Reuse after Access Revocation in Stateful Retrieval-Augmented Generation". 13th International Conference on Information Systems Security and Privacy (ICISSP 2027). Accepted (to appear), Short Paper, Oral Presentation. Page: https://furukawalab.com/papers/revokerag-icissp-2027/
