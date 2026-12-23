@@ -109,13 +109,13 @@ export const Research = () => {
             {showResearchModal && <ResearchModal onClose={() => setShowResearchModal(false)} />}
             {showInteractionModal && <Interaction2026Modal onClose={() => setShowInteractionModal(false)} />}
 
-            <div className="min-h-screen bg-neutral-900 text-white pt-32 pb-24">
+            <div className="min-h-screen bg-neutral-50 dark:bg-neutral-900 text-neutral-900 dark:text-white pt-32 pb-24 transition-colors duration-300">
                 <div className="container mx-auto px-6 max-w-5xl">
                     <div className="mb-12">
-                        <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">
+                        <h1 className="text-5xl md:text-7xl font-black mb-6 tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400">
                             {t('research.title')}
                         </h1>
-                        <p className="text-xl md:text-2xl text-neutral-300 font-bold leading-relaxed py-2">
+                        <p className="text-xl md:text-2xl text-neutral-700 dark:text-neutral-300 font-bold leading-relaxed py-2">
                             {t('research.subtitle')}
                         </p>
                         {/* Research Fields & Keywords */}
@@ -123,9 +123,9 @@ export const Research = () => {
                             {RESEARCH_FIELDS.map((f, idx) => (
                                 <span
                                     key={idx}
-                                    className="px-3 py-1.5 text-xs font-bold rounded-full bg-purple-950/70 text-purple-200 border border-purple-700/70"
+                                    className="px-3 py-1.5 text-xs font-bold rounded-full bg-purple-50 text-purple-800 border border-purple-200 dark:bg-purple-950/70 dark:text-purple-200 dark:border-purple-700/70"
                                 >
-                                    {f.ja} <span className="text-purple-400 font-normal">/ {f.en}</span>
+                                    {f.ja} <span className="text-purple-500 dark:text-purple-400 font-normal">/ {f.en}</span>
                                 </span>
                             ))}
                         </div>
@@ -134,20 +134,20 @@ export const Research = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                         <div className="lg:col-span-8 space-y-12">
                             {/* Core Research Pillars */}
-                            <section className="bg-neutral-800/60 backdrop-blur-sm p-8 rounded-3xl border border-purple-800/60 shadow-2xl space-y-5">
-                                <h2 className="text-2xl font-bold text-purple-300">2つの研究軸（Core Research Questions）</h2>
+                            <section className="bg-white dark:bg-neutral-800/60 backdrop-blur-sm p-8 rounded-3xl border border-purple-200 dark:border-purple-800/60 shadow-lg dark:shadow-2xl space-y-5">
+                                <h2 className="text-2xl font-bold text-purple-700 dark:text-purple-300">2つの研究軸（Core Research Questions）</h2>
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                    <div className="p-5 rounded-2xl bg-neutral-900/70 border border-neutral-700">
-                                        <p className="text-xs font-mono text-purple-400 mb-1">AXIS 01</p>
-                                        <h3 className="font-bold text-lg text-white mb-2">生理反応と主観的意味づけのズレ</h3>
-                                        <p className="text-sm text-neutral-300 leading-relaxed">
+                                    <div className="p-5 rounded-2xl bg-neutral-50 dark:bg-neutral-900/70 border border-neutral-200 dark:border-neutral-700">
+                                        <p className="text-xs font-mono text-purple-600 dark:text-purple-400 mb-1">AXIS 01</p>
+                                        <h3 className="font-bold text-lg text-neutral-900 dark:text-white mb-2">生理反応と主観的意味づけのズレ</h3>
+                                        <p className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
                                             同じ生理反応（HRV・心拍・皮膚電位等）でも、人は「不安」「挑戦」など文脈によって異なる意味づけを行う。単一ラベルへの還元を避け、意味づけの多様性と可変性を科学的に扱う。
                                         </p>
                                     </div>
-                                    <div className="p-5 rounded-2xl bg-neutral-900/70 border border-neutral-700">
-                                        <p className="text-xs font-mono text-cyan-400 mb-1">AXIS 02</p>
-                                        <h3 className="font-bold text-lg text-white mb-2">何を・いつ・どのように伝えるべきか</h3>
-                                        <p className="text-sm text-neutral-300 leading-relaxed">
+                                    <div className="p-5 rounded-2xl bg-neutral-50 dark:bg-neutral-900/70 border border-neutral-200 dark:border-neutral-700">
+                                        <p className="text-xs font-mono text-cyan-600 dark:text-cyan-400 mb-1">AXIS 02</p>
+                                        <h3 className="font-bold text-lg text-neutral-900 dark:text-white mb-2">何を・いつ・どのように伝えるべきか</h3>
+                                        <p className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
                                             生体信号や機微情報を、過剰な断定やプライバシー侵害を起こさずに「何を・いつ・どの粒度・どの表現で」提示・開示・撤回すべきかを、ユビキタスコンピューティング、プライバシー・セキュリティ、HCI、STSの横断視点で設計・実証する。
                                         </p>
                                     </div>
@@ -155,9 +155,9 @@ export const Research = () => {
                             </section>
 
                             {/* Peer-Reviewed Papers & Publications */}
-                            <section className="bg-neutral-800/50 backdrop-blur-sm p-8 rounded-3xl border border-neutral-700 shadow-2xl">
+                            <section className="bg-white dark:bg-neutral-800/50 backdrop-blur-sm p-8 rounded-3xl border border-neutral-200 dark:border-neutral-700 shadow-lg dark:shadow-2xl">
                                 <div className="flex items-center justify-between gap-4 mb-6 flex-wrap">
-                                    <h2 className="text-2xl font-bold text-purple-300 flex items-center gap-2">
+                                    <h2 className="text-2xl font-bold text-purple-700 dark:text-purple-300 flex items-center gap-2">
                                         <BookOpen size={22} />
                                         論文・発表一覧（Publications）
                                     </h2>
@@ -166,13 +166,13 @@ export const Research = () => {
                                             href="https://researchmap.jp/kotaro-furukawa"
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="text-xs font-bold text-emerald-400 hover:underline flex items-center gap-1"
+                                            className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
                                         >
                                             researchmap <ExternalLink size={12} />
                                         </a>
                                         <a
                                             href="/publications/"
-                                            className="text-xs font-bold text-cyan-400 hover:underline flex items-center gap-1"
+                                            className="text-xs font-bold text-cyan-600 dark:text-cyan-400 hover:underline flex items-center gap-1"
                                         >
                                             English Publications Page <ExternalLink size={12} />
                                         </a>
@@ -180,16 +180,16 @@ export const Research = () => {
                                 </div>
                                 <div className="space-y-6">
                                     {PUBLICATIONS.map((p, idx) => (
-                                        <div key={idx} className="p-5 rounded-2xl bg-neutral-900/70 border border-neutral-700/80 space-y-2">
+                                        <div key={idx} className="p-5 rounded-2xl bg-neutral-50 dark:bg-neutral-900/70 border border-neutral-200 dark:border-neutral-700/80 space-y-2">
                                             <div className="flex items-center justify-between gap-2 flex-wrap">
-                                                <span className="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-0.5 rounded-full bg-purple-900/60 text-purple-200 border border-purple-700">
+                                                <span className="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-800 border border-purple-200 dark:bg-purple-900/60 dark:text-purple-200 dark:border-purple-700">
                                                     <Award size={12} /> {p.badge}
                                                 </span>
-                                                <span className="text-xs font-mono text-neutral-400">{p.date}</span>
+                                                <span className="text-xs font-mono text-neutral-500 dark:text-neutral-400">{p.date}</span>
                                             </div>
-                                            <h3 className="text-base md:text-lg font-bold text-white leading-snug">{p.title}</h3>
-                                            <p className="text-xs text-neutral-400">{p.authors} — {p.venue}</p>
-                                            <p className="text-sm text-neutral-300 leading-relaxed">{p.summary}</p>
+                                            <h3 className="text-base md:text-lg font-bold text-neutral-900 dark:text-white leading-snug">{p.title}</h3>
+                                            <p className="text-xs text-neutral-500 dark:text-neutral-400">{p.authors} — {p.venue}</p>
+                                            <p className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">{p.summary}</p>
                                             <div className="pt-2 flex flex-wrap gap-2">
                                                 {p.links.map((lnk, li) => (
                                                     <a
@@ -197,7 +197,7 @@ export const Research = () => {
                                                         href={lnk.url}
                                                         target={lnk.url.startsWith('/') ? undefined : '_blank'}
                                                         rel="noopener noreferrer"
-                                                        className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg bg-neutral-800 hover:bg-purple-900/50 text-cyan-300 border border-neutral-700 transition-colors"
+                                                        className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg bg-white hover:bg-purple-50 text-cyan-700 border border-neutral-200 dark:bg-neutral-800 dark:hover:bg-purple-900/50 dark:text-cyan-300 dark:border-neutral-700 transition-colors"
                                                     >
                                                         <ExternalLink size={11} />
                                                         {lnk.label}
@@ -206,7 +206,7 @@ export const Research = () => {
                                                 {p.modal === 'mobiquitous' && (
                                                     <button
                                                         onClick={() => setShowResearchModal(true)}
-                                                        className="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-cyan-900/40 hover:bg-cyan-900/70 text-cyan-200 border border-cyan-700 transition-colors"
+                                                        className="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-cyan-50 hover:bg-cyan-100 text-cyan-800 border border-cyan-200 dark:bg-cyan-900/40 dark:hover:bg-cyan-900/70 dark:text-cyan-200 dark:border-cyan-700 transition-colors"
                                                     >
                                                         <BookOpen size={11} />
                                                         論文詳細解説を読む
@@ -215,7 +215,7 @@ export const Research = () => {
                                                 {p.modal === 'interaction' && (
                                                     <button
                                                         onClick={() => setShowInteractionModal(true)}
-                                                        className="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-purple-900/40 hover:bg-purple-900/70 text-purple-200 border border-purple-700 transition-colors"
+                                                        className="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-lg bg-purple-50 hover:bg-purple-100 text-purple-800 border border-purple-200 dark:bg-purple-900/40 dark:hover:bg-purple-900/70 dark:text-purple-200 dark:border-purple-700 transition-colors"
                                                     >
                                                         <BookOpen size={11} />
                                                         発表詳細を読む
@@ -228,20 +228,20 @@ export const Research = () => {
                             </section>
 
                             {/* Research Overview Markdown */}
-                            <article className="bg-neutral-800/50 backdrop-blur-sm p-8 md:p-12 rounded-3xl border border-neutral-700 shadow-2xl">
-                                <div className="prose prose-lg prose-invert max-w-none
-                                    prose-headings:font-bold prose-headings:text-purple-300
-                                    prose-p:text-lg prose-p:leading-loose prose-p:text-neutral-200
-                                    prose-strong:text-white prose-a:text-purple-400">
+                            <article className="bg-white dark:bg-neutral-800/50 backdrop-blur-sm p-8 md:p-12 rounded-3xl border border-neutral-200 dark:border-neutral-700 shadow-lg dark:shadow-2xl">
+                                <div className="prose prose-lg prose-neutral dark:prose-invert max-w-none
+                                    prose-headings:font-bold prose-headings:text-purple-700 dark:prose-headings:text-purple-300
+                                    prose-p:text-lg prose-p:leading-loose prose-p:text-neutral-700 dark:prose-p:text-neutral-200
+                                    prose-strong:text-neutral-900 dark:prose-strong:text-white prose-a:text-purple-600 dark:prose-a:text-purple-400">
                                     <ReactMarkdown>{content}</ReactMarkdown>
                                 </div>
                             </article>
                         </div>
 
                         <div className="lg:col-span-4 space-y-6">
-                            <div className="bg-neutral-800/80 p-8 rounded-3xl border border-neutral-700 sticky top-32 space-y-8">
+                            <div className="bg-white dark:bg-neutral-800/80 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-700 shadow-lg dark:shadow-none sticky top-32 space-y-8">
                                 <div>
-                                    <h3 className="text-lg font-bold mb-4 flex items-center gap-2 text-cyan-400">
+                                    <h3 className="text-lg font-bold mb-4 flex items-center gap-2 text-cyan-600 dark:text-cyan-400">
                                         <Newspaper size={18} />
                                         大学広報・公式記事
                                     </h3>
@@ -252,12 +252,12 @@ export const Research = () => {
                                                     href={art.url}
                                                     target="_blank"
                                                     rel="noopener noreferrer"
-                                                    className="block p-3 rounded-xl bg-neutral-900/70 border border-neutral-700/80 hover:border-cyan-500 transition-colors"
+                                                    className="block p-3 rounded-xl bg-neutral-50 dark:bg-neutral-900/70 border border-neutral-200 dark:border-neutral-700/80 hover:border-cyan-500 transition-colors"
                                                 >
-                                                    <span className="block text-[10px] font-mono text-neutral-400">{art.date}</span>
-                                                    <span className="text-xs font-medium text-neutral-200 hover:text-cyan-300 leading-snug flex items-start justify-between gap-2 mt-0.5">
+                                                    <span className="block text-[10px] font-mono text-neutral-500 dark:text-neutral-400">{art.date}</span>
+                                                    <span className="text-xs font-medium text-neutral-800 dark:text-neutral-200 hover:text-cyan-600 dark:hover:text-cyan-300 leading-snug flex items-start justify-between gap-2 mt-0.5">
                                                         <span>{art.title}</span>
-                                                        <ExternalLink size={12} className="shrink-0 mt-0.5 text-cyan-400" />
+                                                        <ExternalLink size={12} className="shrink-0 mt-0.5 text-cyan-600 dark:text-cyan-400" />
                                                     </span>
                                                 </a>
                                             </li>
@@ -265,30 +265,30 @@ export const Research = () => {
                                     </ul>
                                 </div>
 
-                                <div className="pt-6 border-t border-neutral-700">
-                                    <h3 className="text-xl font-bold mb-4 flex items-center gap-3 text-purple-400">
-                                        <span className="p-2 bg-purple-900/30 rounded-lg">{t('research.featured')}</span>
+                                <div className="pt-6 border-t border-neutral-200 dark:border-neutral-700">
+                                    <h3 className="text-xl font-bold mb-4 flex items-center gap-3 text-purple-600 dark:text-purple-400">
+                                        <span className="p-2 bg-purple-100 dark:bg-purple-900/30 rounded-lg">{t('research.featured')}</span>
                                     </h3>
-                                    <p className="text-neutral-400 mb-4 text-sm">
+                                    <p className="text-neutral-600 dark:text-neutral-400 mb-4 text-sm">
                                         {t('research.interview_link')}
                                     </p>
                                     <MediaLinks type="interview" className="grid-cols-1" />
                                 </div>
 
-                                <div className="pt-6 border-t border-neutral-700">
-                                    <h3 className="text-base font-bold mb-3 flex items-center gap-2 text-yellow-400">
+                                <div className="pt-6 border-t border-neutral-200 dark:border-neutral-700">
+                                    <h3 className="text-base font-bold mb-3 flex items-center gap-2 text-amber-600 dark:text-yellow-400">
                                         <span>🐡</span> 市民参加型研究プロジェクト
                                     </h3>
                                     <a
                                         href="https://colabfield.org/project/fugu/"
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="group flex flex-col gap-2 p-4 rounded-xl bg-purple-900/40 border border-purple-700 hover:bg-purple-900/60 transition-all hover:scale-[1.02] shadow-lg"
+                                        className="group flex flex-col gap-2 p-4 rounded-xl bg-purple-50 hover:bg-purple-100 border border-purple-200 dark:bg-purple-900/40 dark:border-purple-700 dark:hover:bg-purple-900/60 transition-all hover:scale-[1.02] shadow-sm dark:shadow-lg"
                                     >
-                                        <span className="text-sm font-bold text-white leading-snug">
+                                        <span className="text-sm font-bold text-neutral-900 dark:text-white leading-snug">
                                             ふぐ研究員募集！— 休む合図のふくらみ技術を開発せよ —
                                         </span>
-                                        <span className="text-xs text-purple-300">CoLabField（みらい共創Award2026特別賞） →</span>
+                                        <span className="text-xs text-purple-700 dark:text-purple-300">CoLabField（みらい共創Award2026特別賞） →</span>
                                     </a>
                                 </div>
                             </div>

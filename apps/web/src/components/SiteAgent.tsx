@@ -134,19 +134,19 @@ export const SiteAgent = () => {
         <div className="fixed bottom-6 z-50 flex flex-col pointer-events-none left-0 right-0 items-center md:left-auto md:right-6 md:items-end">
             {/* Chat Window */}
             {isOpen && (
-                <div className="mb-4 w-[390px] max-w-[calc(100vw-32px)] h-[560px] max-h-[78vh] bg-neutral-900 border border-neutral-700/50 rounded-2xl shadow-2xl flex flex-col overflow-hidden pointer-events-auto animate-in slide-in-from-bottom-10 fade-in duration-200">
-                    <div className="p-4 border-b border-neutral-700/50 bg-neutral-800/50 backdrop-blur-md flex items-center justify-between">
+                <div className="mb-4 w-[390px] max-w-[calc(100vw-32px)] h-[560px] max-h-[78vh] bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-700/50 rounded-2xl shadow-2xl flex flex-col overflow-hidden pointer-events-auto animate-in slide-in-from-bottom-10 fade-in duration-200">
+                    <div className="p-4 border-b border-neutral-200 dark:border-neutral-700/50 bg-neutral-50/90 dark:bg-neutral-800/50 backdrop-blur-md flex items-center justify-between">
                         <div className="flex items-center gap-2">
-                            <div className={`p-1.5 rounded-lg ${status === 'online' ? 'bg-cyan-500/20' : 'bg-red-500/20'}`}>
-                                <Sparkles size={16} className={status === 'online' ? 'text-cyan-400' : 'text-red-400'} />
+                            <div className={`p-1.5 rounded-lg ${status === 'online' ? 'bg-cyan-500/15 dark:bg-cyan-500/20' : 'bg-red-500/15 dark:bg-red-500/20'}`}>
+                                <Sparkles size={16} className={status === 'online' ? 'text-cyan-600 dark:text-cyan-400' : 'text-red-500 dark:text-red-400'} />
                             </div>
                             <div>
-                                <h3 className="font-bold text-sm text-neutral-100">{t('agent.name')}</h3>
+                                <h3 className="font-bold text-sm text-neutral-900 dark:text-neutral-100">{t('agent.name')}</h3>
                                 <div className="flex items-center gap-1.5">
                                     <span className={`w-2 h-2 rounded-full animate-pulse ${status === 'online' ? 'bg-green-500' :
                                         status === 'checking' ? 'bg-yellow-500' : 'bg-red-500'
                                         }`} />
-                                    <span className="text-xs text-neutral-400">
+                                    <span className="text-xs text-neutral-500 dark:text-neutral-400">
                                         {status === 'online' ? t('agent.status_online') : status === 'checking' ? t('agent.status_connecting') : t('agent.status_offline')}
                                     </span>
                                 </div>
@@ -154,7 +154,7 @@ export const SiteAgent = () => {
                         </div>
                         <button
                             onClick={() => setIsOpen(false)}
-                            className="p-1 hover:bg-white/10 rounded-full transition-colors text-neutral-400 hover:text-white"
+                            className="p-1 hover:bg-neutral-200 dark:hover:bg-white/10 rounded-full transition-colors text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white"
                         >
                             <X size={18} />
                         </button>
@@ -162,23 +162,23 @@ export const SiteAgent = () => {
 
                     <div
                         ref={scrollRef}
-                        className="flex-1 overflow-y-auto p-4 space-y-4 scrollbar-thin scrollbar-thumb-neutral-700 hover:scrollbar-thumb-neutral-600"
+                        className="flex-1 overflow-y-auto p-4 space-y-4 scrollbar-thin scrollbar-thumb-neutral-300 dark:scrollbar-thumb-neutral-700 hover:scrollbar-thumb-neutral-400 dark:hover:scrollbar-thumb-neutral-600"
                     >
                         {messages.map((msg, idx) => (
                             msg.role === 'system' ? (
-                                <div key={idx} className="flex gap-2 p-3 bg-red-900/20 border border-red-500/30 rounded-lg text-xs text-red-200">
-                                    <AlertTriangle size={16} className="shrink-0 text-red-400" />
+                                <div key={idx} className="flex gap-2 p-3 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-500/30 rounded-lg text-xs text-red-700 dark:text-red-200">
+                                    <AlertTriangle size={16} className="shrink-0 text-red-500 dark:text-red-400" />
                                     <div className="whitespace-pre-wrap">{msg.content}</div>
                                 </div>
                             ) : (
                                 <div key={idx} className={`flex gap-3 ${msg.role === 'user' ? 'flex-row-reverse' : ''}`}>
-                                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${msg.role === 'bot' ? 'bg-neutral-700 text-cyan-400' : 'bg-neutral-700 text-neutral-300'
+                                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${msg.role === 'bot' ? 'bg-neutral-200 dark:bg-neutral-700 text-cyan-600 dark:text-cyan-400' : 'bg-neutral-200 dark:bg-neutral-700 text-neutral-700 dark:text-neutral-300'
                                         }`}>
                                         {msg.role === 'bot' ? <Bot size={16} /> : <User size={16} />}
                                     </div>
                                     <div className={`px-4 py-2.5 rounded-2xl text-sm leading-relaxed max-w-[80%] ${msg.role === 'bot'
-                                        ? 'bg-neutral-800 text-neutral-200 rounded-tl-none'
-                                        : 'bg-cyan-900/40 text-cyan-100 border border-cyan-800/50 rounded-tr-none'
+                                        ? 'bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 rounded-tl-none'
+                                        : 'bg-cyan-50 dark:bg-cyan-900/40 text-cyan-950 dark:text-cyan-100 border border-cyan-200 dark:border-cyan-800/50 rounded-tr-none'
                                         }`}>
                                         <div className="whitespace-pre-wrap">{msg.content}</div>
                                     </div>
@@ -187,34 +187,34 @@ export const SiteAgent = () => {
                         ))}
                         {isLoading && (
                             <div className="flex gap-3">
-                                <div className="w-8 h-8 rounded-full bg-neutral-700 flex items-center justify-center shrink-0">
-                                    <Bot size={16} className="text-cyan-400 animate-pulse" />
+                                <div className="w-8 h-8 rounded-full bg-neutral-200 dark:bg-neutral-700 flex items-center justify-center shrink-0">
+                                    <Bot size={16} className="text-cyan-600 dark:text-cyan-400 animate-pulse" />
                                 </div>
-                                <div className="px-4 py-2.5 rounded-2xl text-sm bg-neutral-800 text-neutral-400 rounded-tl-none flex items-center gap-1">
-                                    <span className="w-1.5 h-1.5 bg-neutral-500 rounded-full animate-bounce [animation-delay:-0.3s]" />
-                                    <span className="w-1.5 h-1.5 bg-neutral-500 rounded-full animate-bounce [animation-delay:-0.15s]" />
-                                    <span className="w-1.5 h-1.5 bg-neutral-500 rounded-full animate-bounce" />
+                                <div className="px-4 py-2.5 rounded-2xl text-sm bg-neutral-100 dark:bg-neutral-800 text-neutral-500 dark:text-neutral-400 rounded-tl-none flex items-center gap-1">
+                                    <span className="w-1.5 h-1.5 bg-neutral-400 dark:bg-neutral-500 rounded-full animate-bounce [animation-delay:-0.3s]" />
+                                    <span className="w-1.5 h-1.5 bg-neutral-400 dark:bg-neutral-500 rounded-full animate-bounce [animation-delay:-0.15s]" />
+                                    <span className="w-1.5 h-1.5 bg-neutral-400 dark:bg-neutral-500 rounded-full animate-bounce" />
                                 </div>
                             </div>
                         )}
                     </div>
 
                     {/* Quick Prompt Chips */}
-                    <div className="px-3 py-2 border-t border-neutral-800 bg-neutral-900/80 flex gap-1.5 overflow-x-auto scrollbar-none">
+                    <div className="px-3 py-2 border-t border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900/80 flex gap-1.5 overflow-x-auto scrollbar-none">
                         {QUICK_PROMPTS.map((q, idx) => (
                             <button
                                 key={idx}
                                 type="button"
                                 disabled={isLoading}
                                 onClick={() => sendMessage(q)}
-                                className="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-neutral-800 hover:bg-cyan-900/50 text-cyan-300 border border-neutral-700 hover:border-cyan-600 transition-colors disabled:opacity-50"
+                                className="shrink-0 text-[11px] px-2.5 py-1 rounded-full bg-white dark:bg-neutral-800 hover:bg-cyan-50 dark:hover:bg-cyan-900/50 text-cyan-700 dark:text-cyan-300 border border-neutral-300 dark:border-neutral-700 hover:border-cyan-500 dark:hover:border-cyan-600 transition-colors disabled:opacity-50"
                             >
                                 {q}
                             </button>
                         ))}
                     </div>
 
-                    <div className="p-2 border-t border-neutral-700/50 bg-neutral-800/30 flex justify-center">
+                    <div className="p-2 border-t border-neutral-200 dark:border-neutral-700/50 bg-neutral-50/80 dark:bg-neutral-800/30 flex justify-center">
                         <button
                             onClick={async () => {
                                 setIsLoading(true);
@@ -239,14 +239,14 @@ export const SiteAgent = () => {
                         </button>
                     </div>
 
-                    <form onSubmit={handleSubmit} className="p-3 bg-neutral-800/30 border-t border-neutral-700/50">
+                    <form onSubmit={handleSubmit} className="p-3 bg-neutral-50/80 dark:bg-neutral-800/30 border-t border-neutral-200 dark:border-neutral-700/50">
                         <div className="relative">
                             <input
                                 type="text"
                                 value={input}
                                 onChange={(e) => setInput(e.target.value)}
                                 placeholder={t('agent.placeholder')}
-                                className="w-full bg-neutral-900 border border-neutral-700 text-white text-sm rounded-xl pl-4 pr-12 py-3 focus:outline-none focus:border-cyan-500/50 transition-colors placeholder:text-neutral-600"
+                                className="w-full bg-white dark:bg-neutral-900 border border-neutral-300 dark:border-neutral-700 text-neutral-900 dark:text-white text-sm rounded-xl pl-4 pr-12 py-3 focus:outline-none focus:border-cyan-500/50 transition-colors placeholder:text-neutral-400 dark:placeholder:text-neutral-600"
                             />
                             <button
                                 type="submit"

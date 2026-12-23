@@ -83,7 +83,7 @@ export const SocialLinks = ({ variant = 'default' }: SocialLinksProps) => {
     const iconSize = variant === 'large' ? 'w-6 h-6' : 'w-5 h-5';
 
     return (
-        <div className="flex gap-3 justify-center md:justify-start">
+        <div className="flex flex-wrap gap-3 justify-center md:justify-start">
             {socialLinks.map((link) => {
                 const Icon = link.icon;
                 return (
@@ -92,7 +92,7 @@ export const SocialLinks = ({ variant = 'default' }: SocialLinksProps) => {
                         href={link.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`${buttonSize} rounded-full bg-neutral-800/50 backdrop-blur-sm border border-neutral-700 text-neutral-300 transition-all ${link.color} hover:scale-110 hover:text-white`}
+                        className={`${buttonSize} rounded-full bg-neutral-100 dark:bg-neutral-800/50 backdrop-blur-sm border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 transition-all hover:bg-neutral-200 dark:hover:bg-neutral-700 hover:scale-110 hover:text-black dark:hover:text-white`}
                         aria-label={link.name}
                         title={link.name}
                     >
@@ -102,7 +102,7 @@ export const SocialLinks = ({ variant = 'default' }: SocialLinksProps) => {
             })}
             <a
                 href="mailto:f.kotaro.0530@gmail.com"
-                className={`${buttonSize} rounded-full bg-neutral-800/50 backdrop-blur-sm border border-neutral-700 text-neutral-300 transition-all hover:bg-blue-600/20 hover:scale-110 hover:text-white`}
+                className={`${buttonSize} rounded-full bg-neutral-100 dark:bg-neutral-800/50 backdrop-blur-sm border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 transition-all hover:bg-blue-100 dark:hover:bg-blue-600/20 hover:scale-110 hover:text-black dark:hover:text-white`}
                 aria-label="Email"
                 title="Email"
             >

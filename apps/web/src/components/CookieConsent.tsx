@@ -19,15 +19,15 @@ export const CookieConsent = () => {
     if (!show) return null;
 
     return (
-        <div className="fixed bottom-0 left-0 right-0 bg-neutral-900/95 backdrop-blur-md border-t border-neutral-800 p-6 z-50 shadow-2xl">
+        <div className="fixed bottom-0 left-0 right-0 bg-white/95 dark:bg-neutral-900/95 backdrop-blur-md border-t border-neutral-200 dark:border-neutral-800 p-6 z-50 shadow-2xl transition-colors duration-300">
             <div className="container mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
                 <div className="flex items-start gap-4 max-w-2xl">
-                    <div className="p-2 bg-neutral-800 rounded-lg text-cyan-400 mt-1">
+                    <div className="p-2 bg-neutral-100 dark:bg-neutral-800 rounded-lg text-cyan-600 dark:text-cyan-400 mt-1">
                         <Cookie size={24} />
                     </div>
                     <div className="space-y-1">
-                        <p className="font-bold text-white text-sm">Cookie Policy</p>
-                        <p className="text-sm text-neutral-400 leading-relaxed">
+                        <p className="font-bold text-neutral-900 dark:text-white text-sm">Cookie Policy</p>
+                        <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
                             このサイトでは、より良い体験を作るためにCookieを使用しています（アクセス解析など）。
                             個人を特定するような怪しいことはしていませんが、念のためお知らせします。
                         </p>

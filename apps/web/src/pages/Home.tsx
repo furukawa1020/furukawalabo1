@@ -22,14 +22,14 @@ export const Home = () => {
                 </h1>
                 <div className="absolute inset-0 bg-grid-slate-200/50 dark:bg-grid-slate-800/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))]" />
                 <div className="container mx-auto px-6 relative z-10 text-center">
-                    <h2 className="text-xl md:text-2xl font-bold tracking-[0.3em] text-cyan-400 mb-6 uppercase drop-shadow-md">
+                    <h2 className="text-xl md:text-2xl font-bold tracking-[0.3em] text-cyan-600 dark:text-cyan-400 mb-6 uppercase drop-shadow-sm dark:drop-shadow-md">
                         Furukawa Archive OS v1.0
                     </h2>
                     <h1 className="text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter mb-10 leading-[0.9] 
-                        bg-gradient-to-br from-white via-cyan-300 to-purple-400 bg-clip-text text-transparent filter drop-shadow-2xl whitespace-pre-line">
+                        bg-gradient-to-br from-neutral-900 via-cyan-600 to-purple-600 dark:from-white dark:via-cyan-300 dark:to-purple-400 bg-clip-text text-transparent filter drop-shadow-md dark:drop-shadow-2xl whitespace-pre-line">
                         {t('hero.title')}
                     </h1>
-                    <p className="text-xl md:text-3xl text-neutral-300 dark:text-neutral-300 font-bold mb-12 max-w-3xl mx-auto leading-relaxed drop-shadow-lg">
+                    <p className="text-xl md:text-3xl text-neutral-700 dark:text-neutral-300 font-bold mb-12 max-w-3xl mx-auto leading-relaxed dark:drop-shadow-lg">
                         {t('hero.subtitle')}<span className="inline-block text-cyan-600 dark:text-cyan-400 font-black">{t('hero.subtitle_highlight')}</span>
                     </p>
                     <div className="flex flex-col md:flex-row gap-4 justify-center">

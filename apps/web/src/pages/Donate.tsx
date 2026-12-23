@@ -11,13 +11,13 @@ export const Donate = () => {
     // 金額設定（表示用）
     // 金額設定（表示用）
     const amounts = [
-        { value: 1, label: 'Mini', emoji: '🍬', color: 'bg-neutral-800 border-neutral-600 hover:border-neutral-400' },
-        { value: 3, label: 'Snack', emoji: '🍘', color: 'bg-stone-900/40 border-stone-700 hover:border-stone-500' },
-        { value: 5, label: 'Coffee', emoji: '☕', color: 'bg-amber-900/30 border-amber-700 hover:border-amber-500' },
-        { value: 10, label: 'Lunch', emoji: '🍱', color: 'bg-green-900/30 border-green-700 hover:border-green-500' },
-        { value: 30, label: 'Book', emoji: '📚', color: 'bg-blue-900/30 border-blue-700 hover:border-blue-500' },
-        { value: 50, label: 'Support', emoji: '💪', color: 'bg-purple-900/30 border-purple-700 hover:border-purple-500' },
-        { value: 100, label: 'Sponsor', emoji: '⭐', color: 'bg-pink-900/30 border-pink-700 hover:border-pink-500' },
+        { value: 1, label: 'Mini', emoji: '🍬', color: 'bg-neutral-100 dark:bg-neutral-800 border-neutral-300 dark:border-neutral-600' },
+        { value: 3, label: 'Snack', emoji: '🍘', color: 'bg-stone-100 dark:bg-stone-900/40 border-stone-300 dark:border-stone-700' },
+        { value: 5, label: 'Coffee', emoji: '☕', color: 'bg-amber-50 dark:bg-amber-900/30 border-amber-300 dark:border-amber-700' },
+        { value: 10, label: 'Lunch', emoji: '🍱', color: 'bg-green-50 dark:bg-green-900/30 border-green-300 dark:border-green-700' },
+        { value: 30, label: 'Book', emoji: '📚', color: 'bg-blue-50 dark:bg-blue-900/30 border-blue-300 dark:border-blue-700' },
+        { value: 50, label: 'Support', emoji: '💪', color: 'bg-purple-50 dark:bg-purple-900/30 border-purple-300 dark:border-purple-700' },
+        { value: 100, label: 'Sponsor', emoji: '⭐', color: 'bg-pink-50 dark:bg-pink-900/30 border-pink-300 dark:border-pink-700' },
     ];
 
     const handleAskQuestion = async () => {
@@ -56,9 +56,9 @@ export const Donate = () => {
                     {/* Header */}
                     <div className="text-center space-y-6">
                         <h1 className="text-5xl md:text-7xl font-black tracking-tighter mb-4">
-                            DONATE <span className="text-neutral-600">&</span> ASK
+                            DONATE <span className="text-neutral-400 dark:text-neutral-600">&</span> ASK
                         </h1>
-                        <p className="text-xl text-neutral-400 max-w-2xl mx-auto leading-relaxed">
+                        <p className="text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto leading-relaxed">
                             研究活動継続のため、温かいご支援（おやつ代）をお願いします。<br />
                             いただいたご支援はサーバー代や技術書の購入、<br />
                             そして研究の合間の糖分補給に使わせていただきます。
@@ -68,13 +68,13 @@ export const Donate = () => {
                     <div className="grid md:grid-cols-2 gap-8 items-start">
                         {/* Left Column: Donation Section */}
                         <div className="space-y-8">
-                            <div className="bg-neutral-800/30 p-8 rounded-3xl border border-neutral-700/50 text-center relative overflow-hidden group">
+                            <div className="bg-white dark:bg-neutral-800/30 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-700/50 shadow-sm dark:shadow-none text-center relative overflow-hidden group">
                                 <div className="absolute inset-0 bg-gradient-to-b from-yellow-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                                 <div className="relative z-10">
                                     <div className="text-6xl mb-6 animate-bounce-slow">🍪</div>
                                     <h2 className="text-3xl font-bold mb-4">おやつ代を送る</h2>
-                                    <p className="text-neutral-400 mb-8">
+                                    <p className="text-neutral-600 dark:text-neutral-400 mb-8">
                                         Buy Me a Coffee経由で安全に支援できます。<br />
                                         登録不要・クレジットカード対応です。
                                     </p>
@@ -103,7 +103,7 @@ export const Donate = () => {
                                 {amounts.slice(0, 6).map((amount) => (
                                     <div
                                         key={amount.value}
-                                        className={`p-4 rounded-xl border border-neutral-700 bg-neutral-800/50 text-center ${amount.color}`}
+                                        className={`p-4 rounded-xl border text-center ${amount.color}`}
                                     >
                                         <div className="text-2xl mb-2">{amount.emoji}</div>
                                         <div className="font-bold text-sm mb-1">{amount.label}</div>
@@ -113,9 +113,9 @@ export const Donate = () => {
                             </div>
 
                             {/* Share Donation */}
-                            <div className="bg-neutral-800/30 p-8 rounded-3xl border border-neutral-700/50 text-center">
+                            <div className="bg-white dark:bg-neutral-800/30 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-700/50 shadow-sm dark:shadow-none text-center">
                                 <h3 className="text-xl font-bold mb-4">応援をシェア！</h3>
-                                <p className="text-neutral-400 mb-6 text-sm">
+                                <p className="text-neutral-600 dark:text-neutral-400 mb-6 text-sm">
                                     「おやつ代」を送ったことをシェアして、<br />
                                     古川ラボの活動を広めてください！
                                 </p>
@@ -134,7 +134,7 @@ export const Donate = () => {
                         {/* Right Column: Question Box & History */}
                         <div className="space-y-8">
                             {/* Question Box */}
-                            <div className="bg-neutral-800/30 p-8 rounded-3xl border border-neutral-700/50">
+                            <div className="bg-white dark:bg-neutral-800/30 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-700/50 shadow-sm dark:shadow-none">
                                 <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
                                     <span className="text-3xl">📮</span>
                                     <span>質問箱</span>
@@ -144,7 +144,7 @@ export const Donate = () => {
                                         value={question}
                                         onChange={(e) => setQuestion(e.target.value)}
                                         placeholder="研究内容、技術的な質問、人生相談など..."
-                                        className="w-full bg-black/50 border border-neutral-700 rounded-xl p-4 min-h-[150px] focus:ring-2 focus:ring-yellow-500 focus:border-transparent outline-none transition-all resize-none text-lg text-white"
+                                        className="w-full bg-neutral-50 dark:bg-black/50 border border-neutral-300 dark:border-neutral-700 rounded-xl p-4 min-h-[150px] focus:ring-2 focus:ring-yellow-500 focus:border-transparent outline-none transition-all resize-none text-lg text-neutral-900 dark:text-white"
                                     />
                                     <p className="text-sm text-neutral-500">
                                         ※ 質問内容はDBに保存され、X(Twitter)でもメンション付きで投稿されます。
@@ -153,7 +153,7 @@ export const Donate = () => {
                                     <button
                                         onClick={handleAskQuestion}
                                         disabled={!question.trim() || isSending}
-                                        className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-black text-white rounded-xl font-bold hover:bg-neutral-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed border border-neutral-700"
+                                        className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-neutral-900 dark:bg-black text-white rounded-xl font-bold hover:bg-neutral-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed border border-neutral-700"
                                     >
                                         {isSending ? (
                                             '送信中...'
